@@ -1,8 +1,50 @@
 /* Public recruitment information only. Do not add personal records. */
 window.RADAR_PUBLIC_JOBS={
   "version": 1,
-  "lastCompletedAt": "2026-11-28T00:06:45Z",
+  "lastCompletedAt": "2026-11-29T00:49:59Z",
   "items": [
+    {
+      "id": "pku-sph-health-policy-associate-research-2027",
+      "title": "北京大学公共卫生学院卫生政策与管理学系：研究技术系列副研究员",
+      "sourceName": "北京大学公共卫生学院及医学部岗位附件",
+      "url": "https://sph.pku.edu.cn/info/1015/48681.htm",
+      "firstSeenAt": "2026-11-29T00:49:59Z",
+      "checkedAt": "2026-11-29T00:49:59Z",
+      "publishedAt": "2026-11-26",
+      "deadline": null,
+      "deadlineLabel": "未公布／待核实",
+      "status": "官方已公告；邮箱受理状态待核",
+      "verification": "学院2027年度通知及医学部非应届岗位附件已核；经济学博士是否算相关专业及出站、编制待确认",
+      "summary": "北京，具体校区待确认。非应届招聘岗位，1人，博士，研究技术系列一般38周岁及以下；拥有国际一流大学博士后经历、助理教授职位或相当学术水平者优先。卫生政策科研与项目工作。按学院通知邮件提交申请书、履历、代表作（至多10篇）、至少3封独立专家推荐信及其他证明材料。"
+    },
+    {
+      "id": "ruc-business-trade-industrial-2027-repost",
+      "title": "中国人民大学商学院贸易经济系：教师（产业经济方向）",
+      "sourceName": "粉笔资讯（转载待官方核验）",
+      "url": "https://www.fenbi.com/page/exam-information-detail/470729098556416",
+      "firstSeenAt": "2026-11-29T00:49:59Z",
+      "checkedAt": "2026-11-29T00:49:59Z",
+      "publishedAt": null,
+      "deadline": null,
+      "deadlineLabel": "转载列岗位有效期至2027年12月31日，滚动招满即止",
+      "status": "转载待官方核验；暂无可确认的最终截止",
+      "verification": "仅核转载文本；招聘系统未显示单岗原文，公告发布日期、实际地点和受理状态待核",
+      "summary": "转载列北京、1人、2027年教师招聘，要求产业组织研究背景，面向调动、博士后出站和海外留学回国等；讲师一般不超过38周岁。具体工作校区、申请材料、博士后出站时间和编制待核。"
+    },
+    {
+      "id": "ruc-business-trade-commercial-2027-repost",
+      "title": "中国人民大学商学院贸易经济系：教师（商业经济方向）",
+      "sourceName": "粉笔资讯（转载待官方核验）",
+      "url": "https://www.fenbi.com/page/exam-information-detail/470729098294272",
+      "firstSeenAt": "2026-11-29T00:49:59Z",
+      "checkedAt": "2026-11-29T00:49:59Z",
+      "publishedAt": null,
+      "deadline": null,
+      "deadlineLabel": "转载列岗位有效期至2027年12月31日，滚动招满即止",
+      "status": "转载待官方核验；暂无可确认的最终截止",
+      "verification": "仅核转载文本；招聘系统未显示单岗原文，公告发布日期、实际地点和受理状态待核",
+      "summary": "转载列北京、1人、2027年教师招聘，要求商业经济研究背景，面向调动、博士后出站和海外留学回国等；讲师一般不超过38周岁。具体工作校区、申请材料、博士后出站时间和编制待核。"
+    },
     {
       "id": "cufe-ccfd-faculty-2027-batch1",
       "title": "中央财经大学中国财政发展协同创新中心：财政学教学科研岗",
@@ -122,7 +164,7 @@ window.RADAR_PUBLIC_JOBS={
       "url": "https://swlb1.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478595&q=eNplj91qAkEMhd8l1xaWhRb0AQpC3yHEmbgdGzNLMqss4rsbwSmF3p18XCc_XCc3-Creik7-We0MuxsURUqtXFwYdrqIbOCH12u1jM5k6btT52iq2ssTS5fFfYlhGIfx420YYQPVylSUZP_PSXXRZisaT3-WOV0447FKZvMOE2kumRqjXCej80F-AxpcJ9aGVWXtSF5PYQRnw0MY8ViwtjxTI8Vtmeeg70PImaZnri3c7w_jbV5Z",
       "publishedAt": "2026-11-24",
       "firstSeenAt": "2026-11-25T00:29:19Z",
-      "checkedAt": "2026-11-26T00:53:15Z",
+      "checkedAt": "2026-11-29T00:49:59Z",
       "status": "按公告申请期限未到；实时受理状态待核",
       "verification": "院系在 AEA JOE 发布的岗位原文已核；校内招聘系统和既有转载岗位的对应关系待核",
       "deadline": "2027-01-10",
@@ -430,7 +472,7 @@ window.RADAR_PUBLIC_JOBS={
       "url": "https://econ.pku.edu.cn/xwdt/032a9a4d6fb64f39a44fff9cbbe4c23e.htm",
       "publishedAt": "2026-11-26",
       "firstSeenAt": "2026-11-24T08:52:21+08:00",
-      "checkedAt": "2026-11-28T00:06:45Z",
+      "checkedAt": "2026-11-29T00:49:59Z",
       "status": "主办方已公布个人扫码报名及用人单位名录",
       "verification": "北京大学经济学院11月26日正式通知已核；报名二维码见原文，未公布个人截止日及统一材料清单",
       "deadline": null,
@@ -472,7 +514,7 @@ window.RADAR_PUBLIC_JOBS={
       "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111477927",
       "publishedAt": "2026-09-29",
       "firstSeenAt": "2026-11-20T00:20:52.219Z",
-      "checkedAt": "2026-11-26T00:53:15Z",
+      "checkedAt": "2026-11-29T00:49:59Z",
       "status": "临近公告所列截止；具体受理状态以用人单位为准",
       "verification": "AEA JOE公告；与财政系单独公告招聘岗位的重合关系待核，博士后出站、户籍及编制待确认。",
       "deadline": "2026-12-01",
@@ -491,7 +533,7 @@ window.RADAR_PUBLIC_JOBS={
       "verification": "AEA JOE公告，注明转载学校人事部；学校招聘系统具体岗位待核。",
       "status": "临近公告所列截止；招满情况待核",
       "firstSeenAt": "2026-11-19T00:56:06.557Z",
-      "checkedAt": "2026-11-28T00:06:45Z"
+      "checkedAt": "2026-11-29T00:49:59Z"
     },
     {
       "id": "ruc-isf-joe-2027",
@@ -500,7 +542,7 @@ window.RADAR_PUBLIC_JOBS={
       "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478398",
       "publishedAt": "2026-10-30",
       "firstSeenAt": "2026-11-18T07:32:14.713Z",
-      "checkedAt": "2026-11-26T00:53:15Z",
+      "checkedAt": "2026-11-29T00:49:59Z",
       "status": "公告所列截止日期尚未到",
       "verification": "AEA JOE招聘公告；博士后出站、户籍和聘任条件待单位确认",
       "deadline": "2026-12-31",
@@ -682,7 +724,7 @@ window.RADAR_PUBLIC_JOBS={
       "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478355",
       "publishedAt": "2026-10-26",
       "firstSeenAt": "2026-11-17T16:25:00+08:00",
-      "checkedAt": "2026-11-25T00:29:19Z",
+      "checkedAt": "2026-11-29T00:49:59Z",
       "status": "临近公告所列截止；具体受理状态以用人单位为准",
       "verification": "AEA JOE招聘公告；出站、户籍及具体聘任条件以单位核实为准",
       "deadline": "2026-11-30",
@@ -696,7 +738,7 @@ window.RADAR_PUBLIC_JOBS={
       "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478551",
       "publishedAt": "2026-11-12",
       "firstSeenAt": "2026-11-17T16:25:00+08:00",
-      "checkedAt": "2026-11-27T00:36:31Z",
+      "checkedAt": "2026-11-29T00:49:59Z",
       "status": "公告所列申请日期尚未到",
       "verification": "AEA JOE招聘公告；出站、户籍及具体聘任条件以单位核实为准",
       "deadline": "2026-12-10",
@@ -710,7 +752,7 @@ window.RADAR_PUBLIC_JOBS={
       "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111477926",
       "publishedAt": "2026-09-29",
       "firstSeenAt": "2026-11-17T16:25:00+08:00",
-      "checkedAt": "2026-11-28T00:06:45Z",
+      "checkedAt": "2026-11-29T00:49:59Z",
       "status": "临近公告所列截止；具体受理状态以用人单位为准",
       "verification": "AEA JOE招聘公告；出站、户籍及具体聘任条件以单位核实为准",
       "deadline": "2026-12-01",
@@ -724,7 +766,7 @@ window.RADAR_PUBLIC_JOBS={
       "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478250",
       "publishedAt": "2026-10-20",
       "firstSeenAt": "2026-11-17T16:25:00+08:00",
-      "checkedAt": "2026-11-26T00:53:15Z",
+      "checkedAt": "2026-11-29T00:49:59Z",
       "status": "公告所列申请日期尚未到",
       "verification": "AEA JOE招聘公告；出站、户籍及具体聘任条件以单位核实为准",
       "deadline": "2026-12-10",
@@ -849,7 +891,7 @@ window.RADAR_PUBLIC_JOBS={
       "sourceName": "北京大学经济学院",
       "url": "https://econ.pku.edu.cn/tzgg/50170econ391389.htm",
       "firstSeenAt": "2026-10-31T08:25:50.000+08:00",
-      "checkedAt": "2026-11-26T00:53:15Z",
+      "checkedAt": "2026-11-29T00:49:59Z",
       "status": "临近优先考虑时间；最终关闭时间待核",
       "verification": "学院官网直链同一 AEA JOE 公告（2026-02_111478333）；官网页面发布日期与正文年份不一致，招聘批次以两处正文为准。",
       "deadline": "2026-11-30",
@@ -913,7 +955,7 @@ window.RADAR_PUBLIC_JOBS={
       "url": "https://www.csrc.gov.cn/csrc/c100082/c7671318/content.shtml",
       "publishedAt": "2026-11-17",
       "firstSeenAt": "2026-10-29T11:58:01+08:00",
-      "checkedAt": "2026-11-28T00:06:45Z",
+      "checkedAt": "2026-11-29T00:49:59Z",
       "status": "公告所列网申期限未到；入口实际状态待核",
       "verification": "证监会11月17日正式公告确认截止日和网申地址；原研究院线索首次发现时间保留。",
       "deadline": "2026-12-06",
@@ -941,8 +983,8 @@ window.RADAR_PUBLIC_JOBS={
       "url": "https://shanghai.chinatax.gov.cn/xxgk/rsxx/202610/t481764.html",
       "publishedAt": "2026-10-15",
       "firstSeenAt": "2026-10-29T11:58:01+08:00",
-      "checkedAt": "2026-11-28T00:06:45Z",
-      "status": "报名、审查及缴费已结束；准考证打印期",
+      "checkedAt": "2026-11-29T00:49:59Z",
+      "status": "11月29日公共科目笔试；准考证打印当日15:00截止",
       "verification": "上海税务局转载官方报考指南；广州人社11月23日开考提醒复核打印和考试日期；北京市人社局人事考试服务频道列国考准考证入口",
       "deadline": "2026-11-29",
       "deadlineLabel": "准考证打印截止11月29日15:00",
@@ -1087,6 +1129,10 @@ window.RADAR_PUBLIC_JOBS={
     {
       "checkedAt": "2026-11-28T00:06:45Z",
       "summary": "补录中央财经大学中国财政发展协同创新中心教研岗；按北大11月26日正式通知更新12月5日百所经院招聘会个人扫码、入场条件及名录。复核社科院院级公告、证监会原文及国考节点、AEA JOE北京职位与重点高校校院页面。部分高校及社科院动态网申、中证网申、央财校级附件和首经贸第五届论坛原公众号仍待核。"
+    },
+    {
+      "checkedAt": "2026-11-29T00:49:59Z",
+      "summary": "补录北大公卫卫生政策与管理学系副研究员、人大商学院贸易经济系两条转载待核线索。复核社科院院级期限、中证社招及国考公共科目考试节点。社科院网申超时，人大系统未返回单岗详情，中证指定网申无法读取；部分所级、院系原文未找到；央财总附件需验证码；首经贸第五届论坛原报名公告及社科大30人论坛本届原文待核。"
     }
   ]
 };
