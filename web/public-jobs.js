@@ -1,8 +1,64 @@
 /* Public recruitment information only. Do not add personal records. */
 window.RADAR_PUBLIC_JOBS={
   "version": 1,
-  "lastCompletedAt": "2026-12-02T00:14:17Z",
+  "lastCompletedAt": "2026-12-02T13:27:16Z",
   "items": [
+    {
+      "id": "uibe-rigvc-joe-2027-111478677",
+      "title": "对外经济贸易大学全球价值链研究院：助理教授（国际贸易）",
+      "sourceName": "AEA JOE（用人单位发布）",
+      "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478677&q=eNplj91qAkEMhd8l1xa2S-uFDyAU-g4hzqTrtDGzJLOWRXx3I3SK4N3Jd_JzcoHP4q3o5PtqXCfYXaAoUmrlzLDTRWQDP7z-VsvoTJaOnTpHU9VefrN0WdyXGIZxGLcvwwgbqFamoiQfT06qizZb0Xh6WOZ05oxfVTKbd5hIc8nUGD0ZnQ7yH9A4sTasKmtH8vcURnA2PIQRjwVryz01UtyWeQ76PoScabrnen2D6_UGQWFehQ%2C%2C",
+      "publishedAt": "2026-12-01",
+      "deadline": "2026-12-20",
+      "deadlineLabel": "JOE 列12月20日，正文建议该日前交齐材料并滚动审阅至招满",
+      "status": "雇主公告已核；实时受理及招满情况待核",
+      "verification": "AEA JOE 招聘公告列北京、全球价值链研究院和贸易方向；博士后出站及聘任细则待核。",
+      "summary": "北京；全职助理教授。须在学校招聘网申报，同时按公告邮件递交材料并通过 JOE 提交；由三位推荐人将推荐信发至公告指定邮箱。材料包括求职信、成绩单或授课清单、简历、研究陈述和研究样稿。",
+      "firstSeenAt": "2026-12-02T13:27:16Z",
+      "checkedAt": "2026-12-02T13:27:16Z"
+    },
+    {
+      "id": "blcu-business-economic-research-faculty-2027-batch1",
+      "title": "北京语言大学商学院、经济研究院：2027年事业编教学科研岗（第一批）",
+      "sourceName": "北京语言大学人事处；分岗信息转载",
+      "url": "https://renshi.blcu.edu.cn/info/1049/3192.htm",
+      "publishedAt": "2026-11-10",
+      "deadline": "2026-12-31",
+      "deadlineLabel": "校级公告12月31日截止",
+      "status": "校级招聘已核；院系分岗和校区待核",
+      "verification": "校方确认本批面向2027年应届毕业生及2027年出站的全职在站博士后。岗位附件需验证码；院系、分岗方向依据公开转载，须与招聘系统核对。校级公告同时列北京本部和海南国际学院两种工作地点。",
+      "summary": "公开转载的岗位表列商学院、经济研究院教学科研岗，招收方向含理论经济学、应用经济学。年龄一般不超过38周岁。由学校招聘系统报名。院系岗位最终条件及具体工作地点以官方分岗信息为准。",
+      "firstSeenAt": "2026-12-02T13:27:16Z",
+      "checkedAt": "2026-12-02T13:27:16Z"
+    },
+    {
+      "id": "cumtb-faculty-2027-supplementary-window",
+      "title": "中国矿业大学（北京）：2027年度专任教师补充提交窗口",
+      "sourceName": "中国矿业大学（北京）人事处",
+      "url": "https://rs.cumtb.edu.cn/info/1056/3176.htm",
+      "publishedAt": "2026-10-22",
+      "deadline": "2026-12-18",
+      "deadlineLabel": "11月21日至12月18日仍可提交申请；是否组织第二批考核视岗位需求",
+      "status": "校级补投窗口已核；经济学分岗及第二批考核待核",
+      "verification": "校级公告明确补充提交期，并允许2027年出站博士后应聘专任教师。分岗附件需验证码，学校将视首批录用情况和岗位需求决定是否组织第二批考核。",
+      "summary": "北京；第一批专任教师申请期已结束，补投期内仍可通过学校招聘系统申请。出站博士后须在2027年7月15日前完成出站并取得博士后证书。管理学院公开转载列管理科学与工程及工商管理，经济学博士可申请的具体岗位待核。",
+      "firstSeenAt": "2026-12-02T13:27:16Z",
+      "checkedAt": "2026-12-02T13:27:16Z"
+    },
+    {
+      "id": "bjtu-sem-applied-economics-recruitment-lead-2026",
+      "title": "北京交通大学经济管理学院：应用经济学、公共管理引才线索",
+      "sourceName": "北京交通大学人事处索引；招聘公告转载",
+      "url": "https://jgrsc.bjtu.edu.cn/rczp/ce4eba88335a47e9a5716c68302c8f38.htm",
+      "publishedAt": null,
+      "deadline": null,
+      "deadlineLabel": "院系具体批次和截止日待核",
+      "status": "校级索引及转载线索；具体岗位受理待核",
+      "verification": "校方人事处搜索索引列学科范围。学校公告正文暂未能完整打开，转载信息可用于交叉核对。用人单位亦见北大经济学院招聘会公开名录。",
+      "summary": "经管学院所列学科包括应用经济学、公共管理、工商管理和管理科学与工程，学院采用预聘—长聘制度。具体职位、校区、出站条件和本轮申请时间以学校招聘系统和学院确认信息为准。",
+      "firstSeenAt": "2026-12-02T13:27:16Z",
+      "checkedAt": "2026-12-02T13:27:16Z"
+    },
     {
       "id": "cueb-soe-joe-2027-111478673",
       "title": "首都经济贸易大学经济学院：全职教职（讲师／助理教授至教授）",
@@ -612,12 +668,12 @@ window.RADAR_PUBLIC_JOBS={
       "url": "https://econ.pku.edu.cn/xwdt/032a9a4d6fb64f39a44fff9cbbe4c23e.htm",
       "publishedAt": "2026-11-26",
       "firstSeenAt": "2026-11-24T08:52:21+08:00",
-      "checkedAt": "2026-11-29T00:49:59Z",
+      "checkedAt": "2026-12-02T13:27:16Z",
       "status": "主办方已公布个人扫码报名及用人单位名录",
       "verification": "北京大学经济学院11月26日正式通知已核；报名二维码见原文，未公布个人截止日及统一材料清单",
       "deadline": null,
       "deadlineLabel": "个人报名截止未公布",
-      "summary": "北京，12月5日14:00–17:00，北大博雅国际酒店中华厅、大学堂。面向2027年8月31日前获经济学、管理学等相关专业博士学位的应届博士研究生、已毕业博士生及相关专业博士后。个人须扫描原公告二维码报名、选择入离场时间段，成功后凭短信或现场扫码核验。名录含中央民族大学经济学院、中央财经大学经济学院、首都经济贸易大学经济学院等；具体职位和条件以各单位为准。"
+      "summary": "北京，12月5日14:00–17:00，北大博雅国际酒店中华厅、大学堂。面向2027年8月31日前获经济学、管理学等相关专业博士学位的应届博士研究生、已毕业博士生及相关专业博士后。个人须扫描原公告二维码报名、选择入离场时间段，成功后凭短信或现场扫码核验。名录包括北京工商大学经济学院、北京交通大学经济管理学院、首都经济贸易大学经济学院、财政税务学院和数字经济学院、中国传媒大学经济与管理学院、中国地质大学（北京）经济管理学院、中国农业大学经济管理学院、中央财经大学经济学院和中央民族大学经济学院等；具体职位和条件以各单位为准。"
     },
     {
       "id": "cueb-fifth-international-young-scholars-forum-2026",
@@ -1285,6 +1341,10 @@ window.RADAR_PUBLIC_JOBS={
     {
       "checkedAt": "2026-12-02T00:14:17Z",
       "summary": "定向复核北京重点高校、人大七院系、社科院及五所、AEA JOE 北京岗位、人民银行和中证；补录首经贸经济学院和南开经济学院教职，更新既有截止状态。部分所级、院系和网申实时详情、首经贸论坛报名原文待核。"
+    },
+    {
+      "checkedAt": "2026-12-02T13:27:16Z",
+      "summary": "追加核查北京院校教职与引才信息。新增对外经济贸易大学全球价值链研究院、北京语言大学、北京交通大学和中国矿业大学（北京）四条公告或线索；补充北大百所经院招聘会公布的在京用人院系。部分岗位附件需验证码，实际受理、校区和分岗条件以可核实的用人单位信息为准。"
     }
   ]
 };
