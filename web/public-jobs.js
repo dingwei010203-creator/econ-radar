@@ -4,6 +4,20 @@ window.RADAR_PUBLIC_JOBS={
   "lastCompletedAt": "2026-12-03T00:43:57Z",
   "items": [
     {
+      "id": "cup-sem-full-time-faculty-2026-direct",
+      "title": "中国石油大学（北京）经济管理学院：专任教师（直接引进）",
+      "sourceName": "中国石油大学（北京）经济管理学院官网",
+      "url": "https://cup.edu.cn/sba/rczp/a11fe97eb87141269783d3fded8c4456.htm",
+      "publishedAt": "2026-07-27",
+      "deadline": null,
+      "deadlineLabel": "全年接受应聘，按招聘情况和当年指标招满为止",
+      "status": "已核学院正式招聘公告；现有名额和专业匹配待确认",
+      "verification": "学院官网2026年7月27日公告，专任教师（直接引进）与师资博士后、青年论坛分开。",
+      "summary": "北京；方向包括大数据与人工智能、能源市场智慧决策等。符合学院公告所列出站考核标准的国内出站博士后可直接引进，并须有本领域第一作者已发表高水平论文。西方经济学及AI经济学实证是否对口待确认。按公告在学校人才招聘网应聘，同时将简历及支撑材料发至学院邮箱。",
+      "firstSeenAt": "2026-12-02T23:31:45Z",
+      "checkedAt": "2026-12-03T05:31:14Z"
+    },
+    {
       "sourceName": "对外经济贸易大学保险学院；AEA JOE（用人单位发布）",
       "url": "https://insurance.uibe.edu.cn/tzgg/5814972143b24a33842d0270036bea70.htm",
       "publishedAt": "2026-11-23",
