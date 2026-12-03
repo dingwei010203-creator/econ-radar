@@ -4,6 +4,20 @@ window.RADAR_PUBLIC_JOBS={
   "lastCompletedAt": "2026-12-03T00:43:57Z",
   "items": [
     {
+      "id": "pumc-shpm-faculty-2026-standing",
+      "title": "北京协和医学院卫生健康管理政策学院：准聘长聘教职（长期招聘）",
+      "sourceName": "中国医学科学院、北京协和医学院官网",
+      "url": "https://www.pumc.edu.cn/rcjs/rczp/gccrc/09c54f0d37fe40f5bcc5bc67142feaf0.htm",
+      "publishedAt": "2026-09-23",
+      "deadline": null,
+      "deadlineLabel": "公告标注长期有效；未列固定截止",
+      "status": "长期招聘公告已核；学院当前名额及专业认定待确认",
+      "verification": "院校官方公告将该学院列在北京工作地点并单列招聘方向；未公布具体年度名额。",
+      "summary": "北京；长期招聘，方向含卫生经济学、衰老与老年健康、健康与社会保障。助理教授通常须完成博士后训练，或博士毕业后有至少两年科研经历；准聘申请需至少五封推荐信。具体受理、学位专业和出站日期要求以学院答复为准。",
+      "firstSeenAt": "2026-12-03T09:32:52Z",
+      "checkedAt": "2026-12-03T09:32:52Z"
+    },
+    {
       "id": "btbu-econ-2026-high-level-overseas",
       "title": "北京工商大学经济学院：2026年专任教师（高层次人才及海外优秀学者，已截止）",
       "sourceName": "北京市人力资源和社会保障局（北京市教委公告及附件）",
