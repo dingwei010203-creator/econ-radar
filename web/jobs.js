@@ -4,7 +4,28 @@ const C=window.RadarCore,seed=window.RADAR_SEED,$=s=>document.querySelector(s);
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const link=(url,title='打开原文 ↗')=>C.safeURL(url)?`<a href="${esc(C.safeURL(url))}" target="_blank" rel="noopener noreferrer">${esc(title)}</a>`:'';
 const KEY='econ-radar-private-jobs-v1';let state={version:1,jobs:[],events:[],consultations:[],hidden:[],keywords:'经济 金融 财政 计量 劳动 社会保障 公共管理 博士后'},tab='feed',query='',filter='',page=1,feed=mergeFeed({items:[],runs:[]}),sources=[],online=false,editing=null,dirtySources=false,storageBroken=false;
-function mergeFeed(local){const pub=window.RADAR_PUBLIC_JOBS||{items:[],runs:[]};const seen=new Set();const items=[...(pub.items||[]),...(local.items||[])].filter(x=>{const k=x.url||x.id;if(seen.has(k))return false;seen.add(k);return true;});return {...local,items,runs:local.runs||[]};}
+function mergeFeed(local){
+  const pub=window.RADAR_PUBLIC_JOBS||{items:[],runs:[]};
+  const seen=new Set(), publicURLs=new Set();
+  const items=[];
+  for(const x of pub.items||[]){
+    // A single official announcement can contain several distinct jobs.
+    const k=x.id||x.url;
+    if(seen.has(k))continue;
+    seen.add(k);
+    if(x.url)publicURLs.add(x.url);
+    items.push(x);
+  }
+  const localURLs=new Set();
+  for(const x of local.items||[]){
+    const k=x.id||x.url;
+    if(seen.has(k)||(x.url&&(publicURLs.has(x.url)||localURLs.has(x.url))))continue;
+    seen.add(k);
+    if(x.url)localURLs.add(x.url);
+    items.push(x);
+  }
+  return {...local,items,runs:local.runs||[]};
+}
 try{const stored=localStorage.getItem(KEY);if(stored)state={version:1,...C.backup(stored)};}catch(e){storageBroken=true;$('#storage-warning').hidden=false;$('#storage-warning').textContent='浏览器存储不可用或原有数据无法读取。为保护旧记录，已暂停写入。请先导出备份；不要清理浏览器数据。错误：'+e.message;}
 function persist(next){if(storageBroken){toast('存储不可用，未保存。请先导出备份并检查浏览器设置。');return false;}try{localStorage.setItem(KEY,JSON.stringify(next));state=next;return true;}catch(e){$('#storage-warning').hidden=false;$('#storage-warning').textContent='保存失败：'+e.message+'。请导出备份，当前修改尚未保存。';toast('保存失败，请检查存储空间');return false;}}
 let toastTimer;function toast(s){$('#toast').textContent=s;$('#toast').style.display='block';clearTimeout(toastTimer);toastTimer=setTimeout(()=>$('#toast').style.display='none',4500);}
