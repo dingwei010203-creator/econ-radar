@@ -4,6 +4,20 @@ window.RADAR_PUBLIC_JOBS={
   "lastCompletedAt": "2026-12-03T00:43:57Z",
   "items": [
     {
+      "id": "btbu-econ-2026-high-level-overseas",
+      "title": "北京工商大学经济学院：2026年专任教师（高层次人才及海外优秀学者，已截止）",
+      "sourceName": "北京市人力资源和社会保障局（北京市教委公告及附件）",
+      "url": "https://rsj.beijing.gov.cn/xxgk/gkzp/202609/t20260917_4867574.html",
+      "publishedAt": "2026-09-17",
+      "deadline": "2026-11-15",
+      "deadlineLabel": "公告所列报名截止日",
+      "status": "已截止；作为已发布岗位的历史记录",
+      "verification": "官方公告和附件1第1、8项已核：高层次人才2人、海外优秀学者2人。",
+      "summary": "北京；两类经济学院岗位均列0201理论经济学、0202应用经济学和0714统计学，另有相应人才条件；不是一般应届教职或仍可报名的岗位。",
+      "firstSeenAt": "2026-12-03T05:35:26Z",
+      "checkedAt": "2026-12-03T05:35:26Z"
+    },
+    {
       "id": "cup-sem-full-time-faculty-2026-direct",
       "title": "中国石油大学（北京）经济管理学院：专任教师（直接引进）",
       "sourceName": "中国石油大学（北京）经济管理学院官网",
