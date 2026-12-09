@@ -1,8 +1,50 @@
 /* Public recruitment information only. Do not add personal records. */
 window.RADAR_PUBLIC_JOBS={
   "version": 1,
-  "lastCompletedAt": "2026-12-08T00:43:24Z",
+  "lastCompletedAt": "2026-12-09T00:18:28.144Z",
   "items": [
+    {
+      "id": "cnpc-etri-postdoc-energy-diplomacy-2027-lead",
+      "title": "中国石油集团经济技术研究院：能源外交与国际能源合作方向博士后（转载待官方核验）",
+      "sourceName": "华中科技大学就业网转载集团简章；高校人才网分岗转载",
+      "url": "https://m.gaoxiaojob.com/job/detail/2422239.html",
+      "publishedAt": null,
+      "deadline": "2026-12-20",
+      "deadlineLabel": "集团秋季进站报名至12月20日；分岗待核",
+      "status": "转载待官方核验；本批为进站招收",
+      "verification": "高校就业网转载集团简章支持报名窗口及通用条件；分岗题目、专业和北京地点来自分岗转载。原始课题目录与再次进站资格待核。",
+      "summary": "分岗线索为北京，研究能源地缘政治、油气出口和国际合作；转载列经济学等相关专业。集团简章列2027年8月31日前取得博士学历学位，全职博士后年龄一般不超过35周岁，最多申报2岗。扫码查看课题并网申。",
+      "firstSeenAt": "2026-12-09T00:18:28.144Z",
+      "checkedAt": "2026-12-09T00:18:28.144Z"
+    },
+    {
+      "id": "moe-affiliated-2027-written-exam-notice-dec08",
+      "title": "教育部直属事业单位：2027年度招聘笔试及预测试",
+      "sourceName": "教育部人才服务网",
+      "url": "https://jybzp.chsi.com.cn/home/bul/notice/a8s6n3ydpp42s1kb",
+      "publishedAt": "2026-12-08",
+      "deadline": "2026-12-10",
+      "deadlineLabel": "12月9日或10日13:30—17:10预测试；12月12日正式笔试",
+      "status": "仅限已确认笔试考生；本日开始预测试",
+      "verification": "12月8日官方笔试须知明确预测试从13:30开始；考试安排以最新须知为准。",
+      "summary": "线上考试。预测试任选一天，约30分钟。12月12日13:30—14:00候考，14:00—15:30职业能力测验，部分岗位15:40—17:10另有专业知识测验。报名及笔试确认已结束。",
+      "firstSeenAt": "2026-12-09T00:18:28.144Z",
+      "checkedAt": "2026-12-09T00:18:28.144Z"
+    },
+    {
+      "id": "buct-sem-standing-young-talent-channel",
+      "title": "北京化工大学经济管理学院：优秀青年后备人才常年联系渠道",
+      "sourceName": "北京化工大学人才引进办公室",
+      "url": "https://rcb.buct.edu.cn/zpxx/list.htm",
+      "publishedAt": null,
+      "deadline": null,
+      "deadlineLabel": "常年联系；分岗截止未公布",
+      "status": "常年联系渠道已核；2027年经济学专任岗位待核",
+      "verification": "学校人才办原文确认全年招聘及按院系联系。招聘系统分岗详情暂未核实。",
+      "summary": "经济与政策系设国际经济与贸易专业。具体招聘方向、岗位性质、分岗地点及出站博士后资格待核。",
+      "firstSeenAt": "2026-12-09T00:18:28.144Z",
+      "checkedAt": "2026-12-09T00:18:28.144Z"
+    },
     {
       "id": "cass-2027-management-window",
       "title": "中国社会科学院：2027年度管理岗位公开招聘（39人）",
@@ -11,11 +53,11 @@ window.RADAR_PUBLIC_JOBS={
       "publishedAt": "2026-11-23",
       "deadline": "2026-12-08",
       "deadlineLabel": "12月8日18:00（北京时间）",
-      "status": "今日18:00截止；按管理岗位单独报名",
+      "status": "报名已截止；通过资格审查者12月10日至12日确认笔试",
       "verification": "院级正式公告已核；分岗岗位信息表本轮未能读取，逐岗报考限制和工作地点待核。",
       "summary": "院机关和所属事业单位共39人，事业编，每人限报1岗。一般不超过40周岁；出站博士后等为院级招录类别，岗位适用类别、专业、户籍及党籍以附件为准。通过资格审查者于12月10日至12日确认笔试。",
       "firstSeenAt": "2026-12-08T00:43:24Z",
-      "checkedAt": "2026-12-08T00:43:24Z"
+      "checkedAt": "2026-12-09T00:18:28.144Z"
     },
     {
       "id": "bcu-management-teaching-4-2026-lead",
@@ -77,7 +119,7 @@ window.RADAR_PUBLIC_JOBS={
       "publishedAt": "2026-12-03",
       "deadline": "2027-03-31",
       "firstSeenAt": "2026-12-06T00:58:40Z",
-      "checkedAt": "2026-12-08T00:43:24Z",
+      "checkedAt": "2026-12-09T00:18:28.144Z",
       "id": "uibe-2027-school-faculty-dec03",
       "title": "对外经济贸易大学：2027年专职教学科研人员（校级招聘窗口）",
       "sourceName": "对外经济贸易大学人力资源处",
@@ -169,7 +211,7 @@ window.RADAR_PUBLIC_JOBS={
       "verification": "官方公告明确确认窗口与考试日期。个人资格审查结果须登录系统查询。",
       "summary": "仅限本批已报名且通过资格审查人员，逾期未确认视为放弃。笔试12月27日，北京、上海设考点，具体信息以准考证为准。",
       "firstSeenAt": "2026-12-04T01:07:37Z",
-      "checkedAt": "2026-12-08T00:43:24Z"
+      "checkedAt": "2026-12-09T00:18:28.144Z"
     },
     {
       "id": "buaa-weishi-young-scholars-18-2026",
@@ -305,11 +347,11 @@ window.RADAR_PUBLIC_JOBS={
       "publishedAt": "2026-11-23",
       "deadline": "2026-12-06",
       "deadlineLabel": "已报名者12月5日09:00至12月6日24:00查询资格并确认",
-      "status": "已截止；报名确认结束，12月12日下午在线笔试",
+      "status": "报名确认已截止；12月9日或10日预测试，12月12日正式笔试",
       "verification": "教育部人才服务网正式公告。各单位岗位条件及工作地点以分岗附件为准。",
       "summary": "仅涉及本批已报名且完成确认人员。12月9或10日14:00–17:10按安排参加预测试，12月12日下午在线笔试。各岗资格与考试科目以附件及准考证为准。",
       "firstSeenAt": "2026-12-03T00:43:57Z",
-      "checkedAt": "2026-12-07T00:50:45Z"
+      "checkedAt": "2026-12-09T00:18:28.144Z"
     },
     {
       "id": "uibe-rigvc-joe-2027-111478677",
@@ -337,7 +379,7 @@ window.RADAR_PUBLIC_JOBS={
       "verification": "校方确认本批面向2027年应届毕业生及2027年出站的全职在站博士后。岗位附件需验证码；院系、分岗方向依据公开转载，须与招聘系统核对。校级公告同时列北京本部和海南国际学院两种工作地点。",
       "summary": "公开转载的岗位表列商学院、经济研究院教学科研岗，招收方向含理论经济学、应用经济学。年龄一般不超过38周岁。由学校招聘系统报名。院系岗位最终条件及具体工作地点以官方分岗信息为准。",
       "firstSeenAt": "2026-12-02T13:27:16Z",
-      "checkedAt": "2026-12-08T00:43:24Z"
+      "checkedAt": "2026-12-09T00:18:28.144Z"
     },
     {
       "id": "cumtb-faculty-2027-supplementary-window",
@@ -351,21 +393,21 @@ window.RADAR_PUBLIC_JOBS={
       "verification": "校级公告明确补充提交期，并允许2027年出站博士后应聘专任教师。分岗附件需验证码，学校将视首批录用情况和岗位需求决定是否组织第二批考核。",
       "summary": "北京；第一批专任教师申请期已结束，补投期内仍可通过学校招聘系统申请。出站博士后须在2027年7月15日前完成出站并取得博士后证书。管理学院公开转载列管理科学与工程及工商管理，经济学博士可申请的具体岗位待核。",
       "firstSeenAt": "2026-12-02T13:27:16Z",
-      "checkedAt": "2026-12-08T00:43:24Z"
+      "checkedAt": "2026-12-09T00:18:28.144Z"
     },
     {
       "id": "bjtu-sem-applied-economics-recruitment-lead-2026",
       "title": "北京交通大学经济管理学院：应用经济学、公共管理引才线索",
-      "sourceName": "北京交通大学人事处索引；招聘公告转载",
-      "url": "https://jgrsc.bjtu.edu.cn/rczp/ce4eba88335a47e9a5716c68302c8f38.htm",
+      "sourceName": "北京交通大学官方招聘系统",
+      "url": "https://bjtu.zhiye.com/zpdetail/150992512?PageIndex=4",
       "publishedAt": null,
       "deadline": null,
-      "deadlineLabel": "院系具体批次和截止日待核",
-      "status": "校级索引及转载线索；具体岗位受理待核",
-      "verification": "复核人事处公开索引，另有一条常年教师招聘启事：https://jgrsc.bjtu.edu.cn/rczp/189480.htm 。两条原文直接访问受限，具体当年缺额和批次待确认。",
-      "summary": "经管学院所列学科包括应用经济学、公共管理、工商管理和管理科学与工程，学院采用预聘—长聘制度。具体职位、校区、出站条件和本轮申请时间以学校招聘系统和学院确认信息为准。",
+      "deadlineLabel": "岗位页未公布截止日期",
+      "status": "官方系统列助理教授；2027年受理批次及校区待确认",
+      "verification": "官方招聘系统职位页发布于2025年2月26日，地点和截止日期为空。",
+      "summary": "职位页列全职社会招聘，须已获博士学位并取得各阶段学历学位证书，一般不超过35周岁。人事处招募资料列经济管理学院应用经济学等方向。2027年受理、学科名额、校区及出站条件待核。",
       "firstSeenAt": "2026-12-02T13:27:16Z",
-      "checkedAt": "2026-12-05T00:41:04Z"
+      "checkedAt": "2026-12-09T00:18:28.144Z"
     },
     {
       "id": "cueb-soe-joe-2027-111478673",
@@ -393,7 +435,7 @@ window.RADAR_PUBLIC_JOBS={
       "status": "已截止；学院、南开人事处和 AEA JOE 均列12月7日",
       "summary": "天津；教学科研中级岗。学校通用条件为博士学历及学位、2027年应届（排除在职培养、定向、委培），年龄38周岁以下；具体岗如有不同要求以校方附件为准，博士后出站资格待确认。网上申报并向学院送交简历、主论文、教学证明、成绩单或相关证明、两封推荐信。全校所有岗位限报1项。",
       "firstSeenAt": "2026-12-02T00:14:17Z",
-      "checkedAt": "2026-12-08T00:43:24Z"
+      "checkedAt": "2026-12-09T00:18:28.144Z"
     },
     {
       "sourceName": "南开大学经济学院及人事处",
@@ -616,7 +658,7 @@ window.RADAR_PUBLIC_JOBS={
       "deadline": "2026-12-24",
       "deadlineLabel": "线上12月24日截止；线下已于12月7日截止（北京时间）",
       "summary": "北京，12月28日报到，29日至30日举行主论坛及分论坛，线上线下结合。经济管理学院列应用经济学等方向。须取得国内外高校博士学位，原则上不超过40周岁，人文社科或成果突出可适当放宽；海内外知名机构2年以上科研经历优先。活动含引才政策宣讲与洽谈，尚在站人员和填报材料细节待核，参会登记与岗位申请分开。",
-      "checkedAt": "2026-12-08T00:43:24Z",
+      "checkedAt": "2026-12-09T00:18:28.144Z",
       "firstSeenAt": "2026-11-27T00:36:31Z"
     },
     {
@@ -962,7 +1004,7 @@ window.RADAR_PUBLIC_JOBS={
       "url": "https://www.csrc.gov.cn/csrc/c100082/c7672196/content.shtml",
       "publishedAt": "2026-11-20",
       "firstSeenAt": "2026-11-24T08:52:21+08:00",
-      "checkedAt": "2026-12-04T01:07:37Z",
+      "checkedAt": "2026-12-09T00:18:28.144Z",
       "status": "按公告接收简历",
       "verification": "官方公告",
       "deadline": "2026-12-20",
@@ -990,9 +1032,9 @@ window.RADAR_PUBLIC_JOBS={
       "url": "https://mp.weixin.qq.com/s/4Fkiqh0fl9YFntvAxNqrqQ",
       "publishedAt": null,
       "firstSeenAt": "2026-11-22T16:54:12.654Z",
-      "checkedAt": "2026-12-04T01:07:37Z",
+      "checkedAt": "2026-12-09T00:18:28.144Z",
       "status": "校方公开材料确认筹备；本届报名原文待核",
-      "verification": "学校资产管理处公开人才延揽服务比选公告提及第五届论坛。学术桥同名活动列表与微信公众号链接仍待原文核验。采购文件的递交日期不适用于论坛报名。",
+      "verification": "学校比选公告和结果公示确认本届筹备及学术桥提供服务；微信正文未能打开。报名截止、入口和资格待核。",
       "deadline": null,
       "deadlineLabel": "报名截止日期待核",
       "summary": "校方公开材料确认第五届论坛与人才延揽相关；活动安排、报名截止、入口及博士后资格仍缺公开报名原文。学校公开资料：https://zcc.cueb.edu.cn/zbcg/cggg/eb5d727ece1a4767bae320caba08482d.htm"
@@ -1214,7 +1256,7 @@ window.RADAR_PUBLIC_JOBS={
       "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478415",
       "publishedAt": "2026-11-02",
       "firstSeenAt": "2026-11-17T16:25:00+08:00",
-      "checkedAt": "2026-12-08T00:43:24Z",
+      "checkedAt": "2026-12-09T00:18:28.144Z",
       "status": "临期；雇主公告列12月11日截止，实时受理待核",
       "verification": "AEA JOE招聘公告；出站、户籍及具体聘任条件以单位核实为准",
       "deadline": "2026-12-11",
@@ -1242,7 +1284,7 @@ window.RADAR_PUBLIC_JOBS={
       "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478551",
       "publishedAt": "2026-11-12",
       "firstSeenAt": "2026-11-17T16:25:00+08:00",
-      "checkedAt": "2026-12-08T00:43:24Z",
+      "checkedAt": "2026-12-09T00:18:28.144Z",
       "status": "临期；雇主公告列12月10日截止，实时受理待核",
       "verification": "AEA JOE招聘公告；出站、户籍及具体聘任条件以单位核实为准",
       "deadline": "2026-12-10",
@@ -1270,7 +1312,7 @@ window.RADAR_PUBLIC_JOBS={
       "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478250",
       "publishedAt": "2026-10-20",
       "firstSeenAt": "2026-11-17T16:25:00+08:00",
-      "checkedAt": "2026-12-08T00:43:24Z",
+      "checkedAt": "2026-12-09T00:18:28.144Z",
       "status": "临期；AEA JOE 列12月10日北京时间截止",
       "verification": "AEA JOE招聘公告；出站、户籍及具体聘任条件以单位核实为准",
       "deadline": "2026-12-10",
@@ -1459,7 +1501,7 @@ window.RADAR_PUBLIC_JOBS={
       "url": "https://www.csrc.gov.cn/csrc/c100082/c7671318/content.shtml",
       "publishedAt": "2026-11-17",
       "firstSeenAt": "2026-10-29T11:58:01+08:00",
-      "checkedAt": "2026-12-07T00:50:45Z",
+      "checkedAt": "2026-12-09T00:18:28.144Z",
       "status": "已截止；资格审查及后续通知按公告执行",
       "verification": "证监会11月17日公告核实截止及指定入口。入口能抵达前程无忧简历页面，当期岗位和提交状态未能独立核验。",
       "deadline": "2026-12-06",
@@ -1487,7 +1529,7 @@ window.RADAR_PUBLIC_JOBS={
       "url": "https://shanghai.chinatax.gov.cn/xxgk/rsxx/202610/t481764.html",
       "publishedAt": "2026-10-15",
       "firstSeenAt": "2026-10-29T11:58:01+08:00",
-      "checkedAt": "2026-12-07T00:50:45Z",
+      "checkedAt": "2026-12-09T00:18:28.144Z",
       "status": "报名、确认缴费及笔试已结束；待公布成绩查询具体日期",
       "verification": "上海税务局转载官方报考指南；广州人社11月23日开考提醒复核打印和考试日期；北京市人社局人事考试服务频道列国考准考证入口",
       "deadline": "2026-11-29",
@@ -1681,6 +1723,10 @@ window.RADAR_PUBLIC_JOBS={
     {
       "checkedAt": "2026-12-08T00:43:24Z",
       "summary": "复核社科院11月23日两批公告、人大与对外经贸等北京 AEA JOE、央行笔试、北语校级、南开校院、中石大（北京）人事及经管岗位，轮查北京高校官网和北京人社。中石油集团平台、社科院所级入口、部分分岗附件和首经贸论坛报名原文待核，校院入口逐项核查未完成。"
+    },
+    {
+      "checkedAt": "2026-12-09T00:18:28.144Z",
+      "summary": "补录3条（教育部笔试、经研院进站博后待核、北化工常年渠道）；北交核到旧岗位页。已查AEA JOE（人大劳人、应经、对外经贸国际经贸）、社科院院级公告、北语人事处、中石大北京经管及人事处、南开人事处和经济学院、北交招聘系统、北化工人才办、首经贸校方和学术桥、教育部人才服务网、央行、中证及国考。北师、农大、民大及北京多校完成公开检索；院系与系统覆盖不全。社科院官方附件及各所分岗动态未全部直读、北语分岗附件验证码、北化工招聘系统未直读、中石油集团分岗原目录及首经贸微信正文未核。北京其余院校及人大个别院系待逐源轮查。"
     }
   ]
 };
