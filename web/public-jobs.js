@@ -1,7 +1,7 @@
 /* Public recruitment information only. Do not add personal records. */
 window.RADAR_PUBLIC_JOBS={
   "version": 1,
-  "lastCompletedAt": "2026-12-11T00:54:20.322Z",
+  "lastCompletedAt": "2026-12-11T00:56:53.321Z",
   "items": [
     {
       "id": "nankai-finance-assistant-pension-health-2027",
@@ -1154,16 +1154,16 @@ window.RADAR_PUBLIC_JOBS={
     {
       "id": "cueb-fifth-international-young-scholars-forum-2026",
       "title": "首都经济贸易大学第五届国际青年学者论坛",
-      "sourceName": "学术桥高校引才列表（正文待核）",
-      "url": "https://mp.weixin.qq.com/s/4Fkiqh0fl9YFntvAxNqrqQ",
+      "sourceName": "学术桥转载首经贸海报；学校资产管理处公告交叉核对",
+      "url": "https://www.acabridge.cn/yxxw/yxyc/202611/t20261106_2791304.shtml",
       "publishedAt": null,
       "firstSeenAt": "2026-11-22T16:54:12.654Z",
-      "checkedAt": "2026-12-09T00:18:28.144Z",
-      "status": "校方公开材料确认筹备；本届报名原文待核",
-      "verification": "学校比选公告和结果公示确认本届筹备及学术桥提供服务；微信正文未能打开。报名截止、入口和资格待核。",
-      "deadline": null,
-      "deadlineLabel": "报名截止日期待核",
-      "summary": "校方公开材料确认第五届论坛与人才延揽相关；活动安排、报名截止、入口及博士后资格仍缺公开报名原文。学校公开资料：https://zcc.cueb.edu.cn/zbcg/cggg/eb5d727ece1a4767bae320caba08482d.htm"
+      "checkedAt": "2026-12-11T00:56:53.321Z",
+      "status": "转载所列报名和活动期均已过；校方原通知及举办情况待核",
+      "verification": "学校采购公告支持论坛届次与引才性质。11月6日学术桥转载的校方海报提供报名材料、条件和日程；校方独立报名原文及会后报道未取得，转载待官方核验。",
+      "deadline": "2026-11-30",
+      "deadlineLabel": "转载海报列2026-11-30报名截止；12/2至12/4线上活动",
+      "summary": "海报列12月2日上午线上开幕、12月2日至4日分论坛；11月30日前经海报入口交个人简历，最多报2个分论坛。含劳动经济、社保等方向。海内外已获或将获博士学位者可申请，应届博士一般不超过35岁（截至2027年12月31日）；海报说明博士后出站入职待遇，参会资格未单列在站博士后。"
     },
     {
       "id": "ruc-agri-faculty2-2027-repost",
@@ -1859,8 +1859,8 @@ window.RADAR_PUBLIC_JOBS={
       "summary": "复核12月10日至24日节点及AEA JOE北京地区。补入北师大经管、北大光华新公告及清华、央财历史漏项。社科院首批、人行、教育部及证监会公告已查；央财、北语分岗附件、首经贸论坛和部分逐校入口待核。 同日对账贸大中国金融学院院网和 JOE 两则公告。"
     },
     {
-      "checkedAt": "2026-12-11T00:54:20.322Z",
-      "summary": "核对AEA JOE北京、社科院第一批、教育部及中证。补录南开金融历史教职并更新已结束节点。宏观院与发改委公开栏目未核到社发所当期岗。央财与北语逐岗附件、中石油原始课题、北交引才直链及部分逐校入口待复查。"
+      "checkedAt": "2026-12-11T00:56:53.321Z",
+      "summary": "核对AEA JOE北京、社科院第一批、教育部及中证。补录南开金融历史教职并更新已结束节点。宏观院与发改委公开栏目未核到社发所当期岗。央财与北语逐岗附件、中石油原始课题、北交引才直链及部分逐校入口待复查。 首经贸第五届引才论坛补得转载海报，日期已过。"
     }
   ]
 };
