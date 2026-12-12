@@ -1,15 +1,85 @@
 /* Public recruitment information only. Do not add personal records. */
 window.RADAR_PUBLIC_JOBS={
   "version": 1,
-  "lastCompletedAt": "2026-12-11T00:56:53.321Z",
+  "lastCompletedAt": "2026-12-12T00:43:33.841Z",
   "items": [
+    {
+      "id": "cufe-sind-economics-faculty-2027-batch1",
+      "title": "中央财经大学创新发展学院：经济学教学科研岗",
+      "sourceName": "中央财经大学创新发展学院",
+      "url": "https://sind.cufe.edu.cn/info/1051/4977.htm",
+      "publishedAt": "2026-12-01",
+      "deadline": "2027-02-18",
+      "deadlineLabel": "2027-02-18（院网；未注明时刻）",
+      "status": "旧公告本轮补录；按院网窗口，网申实时受理待核",
+      "verification": "学院正文已核；1人及经济增长、宏观经济理论方向与校级表转载吻合。岗位图单独下载受限，020104方向与校内多岗投递口径需网申确认。",
+      "summary": "要求博士学历及学位，年龄原则上不超过38周岁。出站博士后为非事业编六年预聘；拟聘者须于2027年10月31日前办妥出站，11月30日前入职。经济学招聘范围包括宏观经济理论和经济增长等。",
+      "firstSeenAt": "2026-12-12T00:43:33.841Z",
+      "checkedAt": "2026-12-12T00:43:33.841Z"
+    },
+    {
+      "id": "blcu-regional-country-collab-faculty-2027-batch1",
+      "title": "北京语言大学区域国别协同创新中心：教学科研岗（分岗转载待核）",
+      "sourceName": "北京语言大学人事处；高校人才网分岗转载",
+      "url": "https://renshi.blcu.edu.cn/info/1048/3202.htm",
+      "publishedAt": "2026-11-10",
+      "deadline": "2026-12-31",
+      "deadlineLabel": "校级第一批12月31日截止；分岗待核",
+      "status": "校级招聘已核；分岗转载待官方核验",
+      "verification": "校人事正文与单位名称已核；原附件下载为验证码页，分岗转载列1名、博士及理论/应用经济学等。北京本部或海南国际学院的具体安排待确认。",
+      "summary": "首批事业编制招聘2027年应届生及2027年出站博士后，后者须为全职在站人员。年龄一般不超过38周岁。校网要求上传学历学位、社保、个税和英语水平等材料。",
+      "firstSeenAt": "2026-12-12T00:43:33.841Z",
+      "checkedAt": "2026-12-12T00:43:33.841Z"
+    },
+    {
+      "id": "btch-admin-core-2027-batch1",
+      "title": "北京清华长庚医院：行政管理骨干（2人）",
+      "sourceName": "北京市人力资源和社会保障局；医院岗位表",
+      "url": "https://rsj.beijing.gov.cn/xxgk/gkzp/202612/t20261209_4978422.html",
+      "publishedAt": "2026-12-09",
+      "deadline": "2026-12-20",
+      "deadlineLabel": "12月20日网申截止；未注明时刻",
+      "status": "本轮新发现；官方岗位表已核",
+      "verification": "核对北京人社原公告及xlsx分岗第1行。招聘为管理岗位九级；具体编制政策及出站证明节点需按用人单位要求确认。",
+      "summary": "北京，硕士及以上，经济学0201/0202等，38周岁及以下，英语六级。应届毕业生可报，社会人员仅限2027年出站博士后；院级公告列博士后进京落户条件。官网招聘系统交电子简历，管理类岗位包含笔试和面试。",
+      "firstSeenAt": "2026-12-12T00:43:33.841Z",
+      "checkedAt": "2026-12-12T00:43:33.841Z"
+    },
+    {
+      "id": "safe-reserve-investment-research-2027-batch1",
+      "title": "国家外汇管理局中央外汇业务中心：投资研究岗（9人）",
+      "sourceName": "国家外汇管理局官网及第一批岗位表",
+      "url": "https://www.safe.gov.cn/safe/2026/1204/28213.html",
+      "publishedAt": "2026-12-04",
+      "deadline": "2026-12-25",
+      "deadlineLabel": "12月25日网上报名截止",
+      "status": "旧公告本轮补录；应届招聘",
+      "verification": "官方岗位表核定投资研究岗京外生源6人、京内生源及留学回国3人；报名公告未列博士后出站通道，具体岗位工作地点未明确，公开转载列北京。",
+      "summary": "事业单位专业技术岗。经济研究、投资分析、风险管理，接受经济学02等专业，硕士及以上。国内容许2027届或择业期内未落实工作的毕业生；留学回国按公告窗口。年龄不超过38周岁且须达到所列英语门槛。全批每人限报1个岗位。",
+      "firstSeenAt": "2026-12-12T00:43:33.841Z",
+      "checkedAt": "2026-12-12T00:43:33.841Z"
+    },
+    {
+      "id": "ruc-sci-tech-policy-planning-2026-nov27",
+      "title": "中国人民大学科学技术发展部：理工学科规划工作岗（1人）",
+      "sourceName": "中国人民大学人事部",
+      "url": "https://hr.ruc.edu.cn/bsjg/bwryglbgs/bwtzgg/622ff4d5c8024ba0ba1c06a3f90b6ec2.htm",
+      "publishedAt": "2026-11-27",
+      "deadline": "2026-12-13",
+      "deadlineLabel": "原文称12月13日前，未注明时刻",
+      "status": "旧公告本轮补录；临近截止，实时受理待核",
+      "verification": "校人事原文已核。面向社会，劳务派遣非事业编；工作校区、户籍、年龄和博士后出站口径未单列。",
+      "summary": "硕士及以上，承担理工学科规划与材料起草，产业政策研究或重要文件编写经历优先。按公告邮箱提交简历及学历学位证明。",
+      "firstSeenAt": "2026-12-12T00:43:33.841Z",
+      "checkedAt": "2026-12-12T00:43:33.841Z"
+    },
     {
       "id": "cciee-research-2026-dec10",
       "title": "中国国际经济交流中心：科研岗（2026年度公开招聘）",
       "sourceName": "中国国际经济交流中心官网滚动新闻",
       "url": "https://www.cciee.org.cn/gdxx_158050/202612/t20261210_6083799.html",
       "firstSeenAt": "2026-12-11T04:07:03.354Z",
-      "checkedAt": "2026-12-11T04:07:03.354Z",
+      "checkedAt": "2026-12-12T00:43:33.841Z",
       "status": "按官网公告为报名期；邮箱实时受理待核",
       "verification": "公告及报名表已核。中心住所为北京，公告未细分工作地点、科研岗人数、编制、户籍及博士后出站口径。",
       "deadline": "2026-12-18",
@@ -43,7 +113,7 @@ window.RADAR_PUBLIC_JOBS={
       "verification": "已核雇主 JOE 原文和院网招聘启事。两渠道材料和截止不同，申请能否互认待核。",
       "summary": "工作地点北京，招助理教授、副教授、教授，经济和金融各方向开放。初级候选人应在2027年8月前获博士学位。按 JOE 启事发邮件提交求职信、简历、求职论文、教学评价、成绩单和3封推荐信。",
       "firstSeenAt": "2026-12-10T00:32:30.823Z",
-      "checkedAt": "2026-12-11T00:54:20.322Z"
+      "checkedAt": "2026-12-12T00:43:33.841Z"
     },
     {
       "id": "bnu-business-economics-joe-2027-111478698",
@@ -165,11 +235,11 @@ window.RADAR_PUBLIC_JOBS={
       "publishedAt": "2026-12-08",
       "deadline": "2026-12-10",
       "deadlineLabel": "12月9日或10日13:30—17:10预测试；12月12日正式笔试",
-      "status": "预测试已结束；已确认考生12月12日正式笔试，13:30起候考",
+      "status": "12月12日正式笔试；已确认考生13:30起候考。预测试已结束。",
       "verification": "12月8日官方笔试须知明确预测试从13:30开始；考试安排以最新须知为准。",
       "summary": "线上考试。预测试任选一天，约30分钟。12月12日13:30—14:00候考，14:00—15:30职业能力测验，部分岗位15:40—17:10另有专业知识测验。报名及笔试确认已结束。",
       "firstSeenAt": "2026-12-09T00:18:28.144Z",
-      "checkedAt": "2026-12-11T00:54:20.322Z"
+      "checkedAt": "2026-12-12T00:43:33.841Z"
     },
     {
       "id": "buct-sem-standing-young-talent-channel",
@@ -193,11 +263,11 @@ window.RADAR_PUBLIC_JOBS={
       "publishedAt": "2026-11-23",
       "deadline": "2026-12-08",
       "deadlineLabel": "12月8日18:00（北京时间）",
-      "status": "报名已截止；通过资格审查者12月10日至12日确认笔试",
+      "status": "报名已截止；今日为通过资格审查者笔试确认的最后列明日期",
       "verification": "院级正式公告已核；分岗岗位信息表本轮未能读取，逐岗报考限制和工作地点待核。",
       "summary": "院机关和所属事业单位共39人，事业编，每人限报1岗。一般不超过40周岁；出站博士后等为院级招录类别，岗位适用类别、专业、户籍及党籍以附件为准。通过资格审查者于12月10日至12日确认笔试。",
       "firstSeenAt": "2026-12-08T00:43:24Z",
-      "checkedAt": "2026-12-10T00:30:21.789Z"
+      "checkedAt": "2026-12-12T00:43:33.841Z"
     },
     {
       "id": "bcu-management-teaching-4-2026-lead",
@@ -516,10 +586,10 @@ window.RADAR_PUBLIC_JOBS={
       "deadline": "2026-12-31",
       "deadlineLabel": "校级公告12月31日截止",
       "status": "校级招聘已核；院系分岗和校区待核",
-      "verification": "人事处公告列首批为事业编制，面向2027年应届及2027年博士后出站人员；具体方向和资格以官方附件或网申为准，未核实分岗。",
-      "summary": "公开转载的岗位表列商学院、经济研究院教学科研岗，招收方向含理论经济学、应用经济学。年龄一般不超过38周岁。由学校招聘系统报名。院系岗位最终条件及具体工作地点以官方分岗信息为准。",
+      "verification": "校人事11月10日公告及1048/3202同批页面均已核，官方附件仍为验证码页。分岗转载列教学科研1岗1人，另1人为辅导员。教研工作在北京本部还是海南国际学院未核定。",
+      "summary": "事业编制，公开转载的教学科研岗列理论经济学、应用经济学等、博士。校级面向2027应届及2027出站的全职在站人员，年龄一般不超过38岁。12月31日前经学校招聘系统申报。",
       "firstSeenAt": "2026-12-02T13:27:16Z",
-      "checkedAt": "2026-12-11T00:54:20.322Z"
+      "checkedAt": "2026-12-12T00:43:33.841Z"
     },
     {
       "id": "cumtb-faculty-2027-supplementary-window",
@@ -659,7 +729,7 @@ window.RADAR_PUBLIC_JOBS={
       "verification": "学校人事处正式公告；含应用经济学，具体招聘岗位、工作校区及聘任条件待核",
       "summary": "引才论坛。12月24日北京校区，12月25—26日另有雄安活动。年龄一般不超过40周岁，国内在站博士后、符合条件的海外博士或博士后及成果突出的应届博士可报名。开放方向包括应用经济学和公共管理。报名见原文线上入口或二维码，受邀后参会；具体材料和招聘岗位待核。",
       "firstSeenAt": "2026-11-30T00:56:24Z",
-      "checkedAt": "2026-12-11T00:54:20.322Z"
+      "checkedAt": "2026-12-12T00:43:33.841Z"
     },
     {
       "id": "pku-cese-environmental-management-faculty-2027",
@@ -756,7 +826,7 @@ window.RADAR_PUBLIC_JOBS={
       "id": "cass-2027-1-row-57",
       "title": "中国社会科学院经济研究所：科研岗位2（发展经济学、收入分配）",
       "summary": "北京；第一批事业编制专业技术中级，1人。博士后一般须在2027年7月31日前出站并符合在京落户政策。理论经济学或应用经济学博士。应届、博士后出站、京内户籍社会人员、留学回国均有对应通道。出站博后须有3篇核心及以上论文，至少1篇权威或顶级，至多1篇导师一作本人二作；超过公告所述年限须增加篇数，期刊认定及折抵见附件。",
-      "checkedAt": "2026-12-11T00:54:20.322Z",
+      "checkedAt": "2026-12-12T00:43:33.841Z",
       "firstSeenAt": "2026-11-27T00:36:31Z"
     },
     {
@@ -770,7 +840,7 @@ window.RADAR_PUBLIC_JOBS={
       "id": "cass-2027-1-row-58",
       "title": "中国社会科学院经济研究所：科研岗位3（人工智能经济）",
       "summary": "北京；第一批事业编制专业技术中级，1人。博士后一般须在2027年7月31日前出站并符合在京落户政策。限应用经济学（0202）博士。应届、博士后出站、京内户籍社会人员、留学回国均有对应通道。出站博后须有3篇核心及以上论文，至少1篇权威或顶级，至多1篇导师一作本人二作；超过公告所述年限须增加篇数，期刊认定及折抵见附件。",
-      "checkedAt": "2026-12-11T00:54:20.322Z",
+      "checkedAt": "2026-12-12T00:43:33.841Z",
       "firstSeenAt": "2026-11-27T00:36:31Z"
     },
     {
@@ -784,7 +854,7 @@ window.RADAR_PUBLIC_JOBS={
       "id": "cass-2027-1-row-61",
       "title": "中国社会科学院工业经济研究所：科研岗位2（产业经济、技术创新等）",
       "summary": "北京；第一批事业编制专业技术中级，1人。博士后一般须在2027年7月31日前出站并符合在京落户政策。面向京内生源应届及博士后出站；接受理论经济学、应用经济学等博士。方向包括产业经济、企业管理、技术创新及数据分析与AI交叉。出站博后须3篇AMI核心及以上或CSSCI论文，至少1篇为AMI权威及以上中文期刊论文；作者排序、年限及折抵见附件。",
-      "checkedAt": "2026-12-11T00:54:20.322Z",
+      "checkedAt": "2026-12-12T00:43:33.841Z",
       "firstSeenAt": "2026-11-27T00:36:31Z"
     },
     {
@@ -976,12 +1046,12 @@ window.RADAR_PUBLIC_JOBS={
       "url": "https://www.cssn.cn/ggzp/202611/t20261123_6080267.shtml",
       "publishedAt": "2026-11-23",
       "firstSeenAt": "2026-11-24T08:52:21+08:00",
-      "checkedAt": "2026-12-11T00:54:20.322Z",
+      "checkedAt": "2026-12-12T00:43:33.841Z",
       "status": "院级公告列12月13日18:00；分岗实时受理及后续通知待核",
       "verification": "官方公告",
       "deadline": "2026-12-13",
       "deadlineLabel": "12月13日18:00",
-      "summary": "2027年度第一批事业编制专业技术岗位；公告及附件已核。人口学与劳动经济学；博士。出站博士后须有3篇已发表高质量论文，含至少1篇AMI权威及以上，须上传1–2项代表作。博士后一般须于2027年7月31日前出站并符合在京落户政策；每单位限报1岗。"
+      "summary": "事业编专业技术中级，4人。方向人口学与劳动经济学，附件列理论经济学0201、应用经济学0202等。出站博士后和京内户籍社会人员通常须3篇合格论文，其中至多1篇导师一作本人二作，至少1篇AMI权威及以上；博士毕业后工作含在站超过3年，每超1年加1篇。附件有代表作、折抵及外刊认定规则。博士后一般须于2027年7月31日前出站，符合在京落户政策。"
     },
     {
       "id": "cass-2027-1-row-81",
@@ -990,7 +1060,7 @@ window.RADAR_PUBLIC_JOBS={
       "url": "https://www.cssn.cn/ggzp/202611/t20261123_6080267.shtml",
       "publishedAt": "2026-11-23",
       "firstSeenAt": "2026-11-24T08:52:21+08:00",
-      "checkedAt": "2026-12-11T00:54:20.322Z",
+      "checkedAt": "2026-12-12T00:43:33.841Z",
       "status": "院级公告列12月13日18:00；分岗实时受理及后续通知待核",
       "verification": "官方公告",
       "deadline": "2026-12-13",
@@ -1004,7 +1074,7 @@ window.RADAR_PUBLIC_JOBS={
       "url": "https://www.cssn.cn/ggzp/202611/t20261123_6080267.shtml",
       "publishedAt": "2026-11-23",
       "firstSeenAt": "2026-11-24T08:52:21+08:00",
-      "checkedAt": "2026-12-11T00:54:20.322Z",
+      "checkedAt": "2026-12-12T00:43:33.841Z",
       "status": "院级公告列12月13日18:00；分岗实时受理及后续通知待核",
       "verification": "官方公告",
       "deadline": "2026-12-13",
@@ -1018,7 +1088,7 @@ window.RADAR_PUBLIC_JOBS={
       "url": "https://www.cssn.cn/ggzp/202611/t20261123_6080267.shtml",
       "publishedAt": "2026-11-23",
       "firstSeenAt": "2026-11-24T08:52:21+08:00",
-      "checkedAt": "2026-12-11T00:54:20.322Z",
+      "checkedAt": "2026-12-12T00:43:33.841Z",
       "status": "院级公告列12月13日18:00；分岗实时受理及后续通知待核",
       "verification": "官方公告",
       "deadline": "2026-12-13",
@@ -1032,7 +1102,7 @@ window.RADAR_PUBLIC_JOBS={
       "url": "https://www.cssn.cn/ggzp/202611/t20261123_6080267.shtml",
       "publishedAt": "2026-11-23",
       "firstSeenAt": "2026-11-24T08:52:21+08:00",
-      "checkedAt": "2026-12-11T00:54:20.322Z",
+      "checkedAt": "2026-12-12T00:43:33.841Z",
       "status": "院级公告列12月13日18:00；分岗实时受理及后续通知待核",
       "verification": "官方公告",
       "deadline": "2026-12-13",
@@ -1046,7 +1116,7 @@ window.RADAR_PUBLIC_JOBS={
       "url": "https://www.cssn.cn/ggzp/202611/t20261123_6080267.shtml",
       "publishedAt": "2026-11-23",
       "firstSeenAt": "2026-11-24T08:52:21+08:00",
-      "checkedAt": "2026-12-11T00:54:20.322Z",
+      "checkedAt": "2026-12-12T00:43:33.841Z",
       "status": "院级公告列12月13日18:00；分岗实时受理及后续通知待核",
       "verification": "官方公告",
       "deadline": "2026-12-13",
@@ -1060,7 +1130,7 @@ window.RADAR_PUBLIC_JOBS={
       "url": "https://www.cssn.cn/ggzp/202611/t20261123_6080267.shtml",
       "publishedAt": "2026-11-23",
       "firstSeenAt": "2026-11-24T08:52:21+08:00",
-      "checkedAt": "2026-12-11T00:54:20.322Z",
+      "checkedAt": "2026-12-12T00:43:33.841Z",
       "status": "院级公告列12月13日18:00；分岗实时受理及后续通知待核",
       "verification": "官方公告",
       "deadline": "2026-12-13",
@@ -1074,7 +1144,7 @@ window.RADAR_PUBLIC_JOBS={
       "url": "https://www.cssn.cn/ggzp/202611/t20261123_6080267.shtml",
       "publishedAt": "2026-11-23",
       "firstSeenAt": "2026-11-24T08:52:21+08:00",
-      "checkedAt": "2026-12-11T00:54:20.322Z",
+      "checkedAt": "2026-12-12T00:43:33.841Z",
       "status": "院级公告列12月13日18:00；分岗实时受理及后续通知待核",
       "verification": "官方公告",
       "deadline": "2026-12-13",
@@ -1088,7 +1158,7 @@ window.RADAR_PUBLIC_JOBS={
       "url": "https://www.cssn.cn/ggzp/202611/t20261123_6080267.shtml",
       "publishedAt": "2026-11-23",
       "firstSeenAt": "2026-11-24T08:52:21+08:00",
-      "checkedAt": "2026-12-11T00:54:20.322Z",
+      "checkedAt": "2026-12-12T00:43:33.841Z",
       "status": "院级公告列12月13日18:00；分岗实时受理及后续通知待核",
       "verification": "官方公告",
       "deadline": "2026-12-13",
@@ -1102,7 +1172,7 @@ window.RADAR_PUBLIC_JOBS={
       "url": "https://www.cssn.cn/ggzp/202611/t20261123_6080267.shtml",
       "publishedAt": "2026-11-23",
       "firstSeenAt": "2026-11-24T08:52:21+08:00",
-      "checkedAt": "2026-12-11T00:54:20.322Z",
+      "checkedAt": "2026-12-12T00:43:33.841Z",
       "status": "院级公告列12月13日18:00；分岗实时受理及后续通知待核",
       "verification": "官方公告",
       "deadline": "2026-12-13",
@@ -1340,7 +1410,7 @@ window.RADAR_PUBLIC_JOBS={
       "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478437",
       "publishedAt": "2026-11-06",
       "firstSeenAt": "2026-11-17T16:25:00+08:00",
-      "checkedAt": "2026-12-11T00:54:20.322Z",
+      "checkedAt": "2026-12-12T00:43:33.841Z",
       "status": "申请截止存在冲突；按正文12月15日准备，平台字段列12月31日",
       "verification": "AEA JOE招聘公告；出站、户籍及具体聘任条件以单位核实为准",
       "deadline": "2026-12-15",
@@ -1382,7 +1452,7 @@ window.RADAR_PUBLIC_JOBS={
       "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478552&q=eNplj0EKAjEMRe_S9QgyCxceQBC8Q4htHKsxHZKOMoh3N8JUBHc_L8nPzzMcstUsg-2K3sL2GbJcMMaa7xS2MjF34Urzo2gCI9R4btTIh4q08kLcZDabfDn0636zWvehC0XzkAV5_9eJZZKqMygNP2aGd0pwKpxIrcGIknLCSmBR8Xbkb0ClSFKhCM8N8fIUeHBSOHrDH3NWp09qQL_N4-gUmV2POCx2r9cbrohgaw%2C%2C",
       "publishedAt": "2026-11-18",
       "firstSeenAt": "2026-11-20T06:30:40.246Z",
-      "checkedAt": "2026-12-11T00:54:20.322Z",
+      "checkedAt": "2026-12-12T00:43:33.841Z",
       "status": "公告列12月24日截止；实时受理待核",
       "verification": "AEA JOE招聘公告；与国际经济贸易学院为不同公告。博士后出站等具体聘任条件待单位核实。",
       "deadline": "2026-12-24",
@@ -1396,8 +1466,8 @@ window.RADAR_PUBLIC_JOBS={
       "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478415",
       "publishedAt": "2026-11-02",
       "firstSeenAt": "2026-11-17T16:25:00+08:00",
-      "checkedAt": "2026-12-11T00:54:20.322Z",
-      "status": "今日12月11日截止；具体时刻及实时受理待核",
+      "checkedAt": "2026-12-12T00:43:33.841Z",
+      "status": "12月11日公告截止日已过；未核实延期",
       "verification": "AEA JOE招聘公告；出站、户籍及具体聘任条件以单位核实为准",
       "deadline": "2026-12-11",
       "deadlineLabel": "JOE所列申请截止",
@@ -1641,7 +1711,7 @@ window.RADAR_PUBLIC_JOBS={
       "url": "https://www.cifcm.cn/xwdt/yjydt/202611/16/2122133806940020737.html",
       "publishedAt": "2026-11-17",
       "firstSeenAt": "2026-10-29T11:58:01+08:00",
-      "checkedAt": "2026-12-11T00:54:20.322Z",
+      "checkedAt": "2026-12-12T00:43:33.841Z",
       "status": "12月6日24:00网申已结束；笔面试等后续通知待核",
       "verification": "证监会原文链接本轮跳转首页；用人单位官网原文可读，确认仅网申，12月6日24:00截止。",
       "deadline": "2026-12-06",
@@ -1879,6 +1949,10 @@ window.RADAR_PUBLIC_JOBS={
     {
       "checkedAt": "2026-12-11T04:07:03.354Z",
       "summary": "定向补查中国国际经济交流中心和中央团校（中国青年政治学院）。补录国经中心正式科研岗，中央团校未核到2027年度新批次。"
+    },
+    {
+      "checkedAt": "2026-12-12T00:43:33.841Z",
+      "summary": "复核AEA JOE北京岗位、社科院岗位表和国经中心。补录央财创新发展、清华长庚行政管理、外汇业务中心及人大科技规划；北语区域国别分岗转载待核。央财及北语附件、部分校内系统和中石油原始课题仍有缺口。"
     }
   ]
 };
