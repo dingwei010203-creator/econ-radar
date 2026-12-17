@@ -1,8 +1,22 @@
 /* Public recruitment information only. Do not add personal records. */
 window.RADAR_PUBLIC_JOBS={
   "version": 1,
-  "lastCompletedAt": "2026-12-16T00:38:48.610Z",
+  "lastCompletedAt": "2026-12-17T00:15:54.042Z",
   "items": [
+    {
+      "id": "tsinghua-pbcsf-faculty-joe-2027-111478170",
+      "title": "清华大学五道口金融学院：2027年全职金融教职",
+      "sourceName": "清华大学五道口金融学院、AEA JOE",
+      "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478170",
+      "publishedAt": "2026-10-13",
+      "firstSeenAt": "2026-12-17T00:15:54.042Z",
+      "checkedAt": "2026-12-17T00:15:54.042Z",
+      "deadline": "2026-12-04",
+      "deadlineLabel": "2026年12月4日20:00（北京时间）",
+      "status": "旧公告补录，申请期已结束",
+      "verification": "学院教研系列官网和用人单位在 AEA JOE 发布的公告一致。工作地点北京，未见本批延期。",
+      "summary": "招助理教授、副教授和教授。助理教授应已获金融、经济学或相关交叉领域博士学位，或接近在2027年6月完成。金融各方向及交叉领域均可申请。须经学院招聘系统申报，具体材料和推荐信要求以系统为准。"
+    },
     {
       "id": "bjut-sem-applied-economics-talent-2026",
       "title": "北京工业大学经济与管理学院：应用经济学高层次人才引进",
@@ -52,7 +66,7 @@ window.RADAR_PUBLIC_JOBS={
       "url": "https://glxy.cumtb.edu.cn/info/1104/15588.htm",
       "publishedAt": "2026-10-29",
       "firstSeenAt": "2026-12-14T00:55:58.071Z",
-      "checkedAt": "2026-12-16T00:38:48.610Z",
+      "checkedAt": "2026-12-17T00:15:54.042Z",
       "status": "临近截止；12月18日前可补投，第二批考核待定",
       "verification": "学院官方分岗表列工商管理学1202，国内应届和出站通道优先工商管理、会计、经济学等相关专业。校级附件需验证码，具体020104审核、名额、岗位校区及第二批考核待核。",
       "deadline": "2026-12-18",
@@ -163,7 +177,7 @@ window.RADAR_PUBLIC_JOBS={
       "sourceName": "中国国际经济交流中心官网滚动新闻",
       "url": "https://www.cciee.org.cn/gdxx_158050/202612/t20261210_6083799.html",
       "firstSeenAt": "2026-12-11T04:07:03.354Z",
-      "checkedAt": "2026-12-16T00:38:48.610Z",
+      "checkedAt": "2026-12-17T00:15:54.042Z",
       "status": "临近截止；按官网公告12月18日报名截止，实时邮箱受理待核",
       "verification": "中心官网12月10日原文与中国社会科学网12月11日刊载一致。中心住所为北京，公告未单列科研岗人数、工作地点、编制、户籍及博士后出站口径。",
       "deadline": "2026-12-18",
@@ -197,7 +211,7 @@ window.RADAR_PUBLIC_JOBS={
       "verification": "已核雇主 JOE 原文和院网招聘启事。两渠道材料和截止不同，申请能否互认待核。",
       "summary": "工作地点北京，招助理教授、副教授、教授，经济和金融各方向开放。初级候选人应在2027年8月前获博士学位。按 JOE 启事发邮件提交求职信、简历、求职论文、教学评价、成绩单和3封推荐信。",
       "firstSeenAt": "2026-12-10T00:32:30.823Z",
-      "checkedAt": "2026-12-16T00:38:48.610Z"
+      "checkedAt": "2026-12-17T00:15:54.042Z"
     },
     {
       "id": "bnu-business-economics-joe-2027-111478698",
@@ -253,7 +267,7 @@ window.RADAR_PUBLIC_JOBS={
       "verification": "已核雇主原文，工作地点北京。编制及博士后出站口径待核。",
       "summary": "招聘各职级教师。经济学、计量经济学、金融或相关方向博士，欢迎公共经济、健康经济及计量背景。按原文邮件投递；申请终身职位者可免三封推荐信要求。",
       "firstSeenAt": "2026-12-10T00:30:21.789Z",
-      "checkedAt": "2026-12-10T00:30:21.789Z"
+      "checkedAt": "2026-12-17T00:15:54.042Z"
     },
     {
       "id": "tsinghua-sem-finance-joe-2027-111478240",
@@ -659,7 +673,7 @@ window.RADAR_PUBLIC_JOBS={
       "verification": "AEA JOE 招聘公告列北京、全球价值链研究院和贸易方向；博士后出站及聘任细则待核。",
       "summary": "北京；全职助理教授。须在学校招聘网申报，同时按公告邮件递交材料并通过 JOE 提交；由三位推荐人将推荐信发至公告指定邮箱。材料包括求职信、成绩单或授课清单、简历、研究陈述和研究样稿。",
       "firstSeenAt": "2026-12-02T13:27:16Z",
-      "checkedAt": "2026-12-14T00:55:58.071Z"
+      "checkedAt": "2026-12-17T00:15:54.042Z"
     },
     {
       "id": "blcu-business-economic-research-faculty-2027-batch1",
@@ -687,7 +701,7 @@ window.RADAR_PUBLIC_JOBS={
       "verification": "校级公告明确补充提交期，并允许2027年出站博士后应聘专任教师。分岗附件需验证码，学校将视首批录用情况和岗位需求决定是否组织第二批考核。",
       "summary": "北京。第一批报名已结束，12月18日仍可通过学校招聘系统补投。出站博士后须在2027年7月15日前完成出站并取得博士后证书。管理学院已发布官方分岗说明，工商管理学岗位备注含经济学相关背景；具体专业审核、名额及第二批考核待核。",
       "firstSeenAt": "2026-12-02T13:27:16Z",
-      "checkedAt": "2026-12-16T00:38:48.610Z"
+      "checkedAt": "2026-12-17T00:15:54.042Z"
     },
     {
       "id": "bjtu-sem-applied-economics-recruitment-lead-2026",
@@ -823,11 +837,11 @@ window.RADAR_PUBLIC_JOBS={
       "publishedAt": "2026-11-07",
       "deadline": "2026-12-25",
       "deadlineLabel": "12月17日意向材料；12月25日院系完整申请；JOE结构化栏另列12月31日",
-      "status": "临近意向材料日期；12月17日先交意向材料，12月25日完整申请",
+      "status": "12月17日提交意向，12月25日提交完整材料。平台截止栏另列12月31日",
       "verification": "已直读用人单位 AEA JOE 公告（2026-02_111478529）；正文列12月17日意向和12月25日完整材料，平台截止栏列12月31日。院系独立原页直连待核。",
       "summary": "北京。助理教授、副教授、教授，预聘轨或长聘。须持相关博士学位，列经济学、公共政策、政治学和社会学等；关注环境经济与公共政策。邮件先交简历、代表作和推荐人信息，完整包另含求职信、研究及教学陈述和至少3封推荐信。博士后出站时间、户籍及编制未单列。",
       "firstSeenAt": "2026-11-30T00:56:24Z",
-      "checkedAt": "2026-12-16T00:38:48.610Z"
+      "checkedAt": "2026-12-17T00:15:54.042Z"
     },
     {
       "id": "pku-environment-young-talent-forum-2027",
@@ -1354,7 +1368,7 @@ window.RADAR_PUBLIC_JOBS={
       "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111477927",
       "publishedAt": "2026-09-29",
       "firstSeenAt": "2026-11-20T00:20:52.219Z",
-      "checkedAt": "2026-12-02T00:14:17Z",
+      "checkedAt": "2026-12-17T00:15:54.042Z",
       "status": "公告所列12月1日材料期限已过；未核实延期",
       "verification": "AEA JOE公告；与财政系单独公告招聘岗位的重合关系待核，博士后出站、户籍及编制待确认。",
       "deadline": "2026-12-01",
@@ -1373,7 +1387,7 @@ window.RADAR_PUBLIC_JOBS={
       "verification": "AEA JOE公告，注明转载学校人事部；学校招聘系统具体岗位待核。",
       "status": "公告所列12月1日材料期限已过；未核实延期",
       "firstSeenAt": "2026-11-19T00:56:06.557Z",
-      "checkedAt": "2026-12-02T00:14:17Z"
+      "checkedAt": "2026-12-17T00:15:54.042Z"
     },
     {
       "id": "ruc-isf-joe-2027",
@@ -1466,7 +1480,7 @@ window.RADAR_PUBLIC_JOBS={
       "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478239",
       "publishedAt": "2026-10-19",
       "firstSeenAt": "2026-11-17T16:25:00+08:00",
-      "checkedAt": "2026-11-17T16:25:00+08:00",
+      "checkedAt": "2026-12-17T00:15:54.042Z",
       "status": "JOE列12月31日，招满为止",
       "verification": "AEA JOE招聘公告；出站、户籍及具体聘任条件以单位核实为准",
       "deadline": "2026-12-31",
@@ -1536,7 +1550,7 @@ window.RADAR_PUBLIC_JOBS={
       "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478552",
       "publishedAt": "2026-11-18",
       "firstSeenAt": "2026-11-20T06:30:40.246Z",
-      "checkedAt": "2026-12-15T01:19:00.450Z",
+      "checkedAt": "2026-12-17T00:15:54.042Z",
       "status": "公告列12月24日截止；实时受理待核",
       "verification": "AEA JOE招聘公告；与国际经济贸易学院为不同公告。博士后出站等具体聘任条件待单位核实。",
       "deadline": "2026-12-24",
@@ -1564,7 +1578,7 @@ window.RADAR_PUBLIC_JOBS={
       "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478355",
       "publishedAt": "2026-10-26",
       "firstSeenAt": "2026-11-17T16:25:00+08:00",
-      "checkedAt": "2026-12-01T00:22:03Z",
+      "checkedAt": "2026-12-17T00:15:54.042Z",
       "status": "11月30日公告所列材料截止已过；未核实延期",
       "verification": "AEA JOE招聘公告；出站、户籍及具体聘任条件以单位核实为准",
       "deadline": "2026-11-30",
@@ -1731,7 +1745,7 @@ window.RADAR_PUBLIC_JOBS={
       "sourceName": "北京大学经济学院",
       "url": "https://econ.pku.edu.cn/tzgg/50170econ391389.htm",
       "firstSeenAt": "2026-10-31T08:25:50.000+08:00",
-      "checkedAt": "2026-12-08T00:43:24Z",
+      "checkedAt": "2026-12-17T00:15:54.042Z",
       "status": "已截止；AEA JOE 显示申请已关闭",
       "verification": "校院公告说明充分考虑日期，AEA JOE 现显示申请截止。",
       "deadline": "2026-11-30",
@@ -2053,6 +2067,10 @@ window.RADAR_PUBLIC_JOBS={
     {
       "checkedAt": "2026-12-16T00:38:48.610Z",
       "summary": "复核 AEA JOE 北京工作地点28条、社科院首批与附件、国经中心官网及矿大北京，轮查北外官网与教师系统、北工大人才招聘网及北语、南开等。补录北工大应用经济学引才并更新两项截止状态。央财和北语分岗附件、社科院若干所网、中石油集团平台及部分校内网申受限。"
+    },
+    {
+      "checkedAt": "2026-12-17T00:15:54.042Z",
+      "summary": "AEA JOE全量按工作地点核对北京28条，补录清华五道口已截止教职。复核北大环境管理意向节点、国经中心、矿大北京和贸大，检查社科院总公告及附件、人大人事及部分院系、北师、农大、民大、北语、南开。社科院部分所网、中石油集团网申、央财及北语分岗附件受限。"
     }
   ]
 };
