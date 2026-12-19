@@ -1,8 +1,36 @@
 /* Public recruitment information only. Do not add personal records. */
 window.RADAR_PUBLIC_JOBS={
   "version": 1,
-  "lastCompletedAt": "2026-12-18T00:36:42.316Z",
+  "lastCompletedAt": "2026-12-19T00:59:35.872Z",
   "items": [
+    {
+      "id": "ncut-sem-digital-economy-faculty-2026-batch3",
+      "title": "北方工业大学经济管理学院：数字经济等数智化管理交叉方向教师",
+      "sourceName": "北方工业大学人事处及第三批岗位信息表",
+      "url": "https://hr.ncut.edu.cn/info/1050/7757.htm",
+      "publishedAt": "2026-07-01",
+      "deadline": "2026-07-09",
+      "deadlineLabel": "2026年7月9日，公告未列具体时刻",
+      "status": "旧公告补录，已截止",
+      "verification": "学校人事处正文和官方岗位附件均已核。未见本批延期。",
+      "summary": "北京第三批教学科研型教师，专业技术九级，招2人。博士，专业列理论经济学、应用经济学、管理科学与工程及工商管理。方向包括数字经济、智能会计及大数据管理。",
+      "firstSeenAt": "2026-12-19T00:59:35.872Z",
+      "checkedAt": "2026-12-19T00:59:35.872Z"
+    },
+    {
+      "id": "ruc-econ-faculty-4-2027-repost",
+      "title": "中国人民大学经济学院：企业经济学方向教师岗位4（转载待官方核验）",
+      "sourceName": "高校人才网分岗转载",
+      "url": "https://m.gaoxiaojob.com/job/detail/2394090.html",
+      "publishedAt": null,
+      "deadline": "2026-12-31",
+      "deadlineLabel": "转载列12月31日，滚动招满即止，官方待核",
+      "status": "转载待官方核验，分岗实时受理待确认",
+      "verification": "校招聘系统首页可访问，但未取得该岗位的当期官方详情。11月12日是转载日期，原始发布日期、截止、校区及聘用细则待核。",
+      "summary": "转载列北京、企业经济学方向、理论经济学或应用经济学博士，招聘对象含调动、博士后出站及海外回国人员。与经济学院已截止的 JOE 批次的对应关系待核。",
+      "firstSeenAt": "2026-12-19T00:59:35.872Z",
+      "checkedAt": "2026-12-19T00:59:35.872Z"
+    },
     {
       "id": "tsinghua-pbcsf-faculty-joe-2027-111478170",
       "title": "清华大学五道口金融学院：2027年全职金融教职",
@@ -66,8 +94,8 @@ window.RADAR_PUBLIC_JOBS={
       "url": "https://glxy.cumtb.edu.cn/info/1104/15588.htm",
       "publishedAt": "2026-10-29",
       "firstSeenAt": "2026-12-14T00:55:58.071Z",
-      "checkedAt": "2026-12-18T00:36:42.316Z",
-      "status": "公告列12月18日补投截止，第二批考核待定",
+      "checkedAt": "2026-12-19T00:59:35.872Z",
+      "status": "公告补投期已于12月18日结束，第二批考核待定",
       "verification": "学院官方分岗表列工商管理学1202，国内应届和出站通道优先工商管理、会计、经济学等相关专业。校级附件需验证码，具体020104审核、名额、岗位校区及第二批考核待核。",
       "deadline": "2026-12-18",
       "deadlineLabel": "11月21日至12月18日可在校网补投；第二批考核视需求",
@@ -177,8 +205,8 @@ window.RADAR_PUBLIC_JOBS={
       "sourceName": "中国国际经济交流中心官网滚动新闻",
       "url": "https://www.cciee.org.cn/gdxx_158050/202612/t20261210_6083799.html",
       "firstSeenAt": "2026-12-11T04:07:03.354Z",
-      "checkedAt": "2026-12-18T00:36:42.316Z",
-      "status": "公告列12月18日截止，未注明具体时刻，邮箱实时受理待核",
+      "checkedAt": "2026-12-19T00:59:35.872Z",
+      "status": "公告报名期已于12月18日结束，未查到延期",
       "verification": "中心官网12月10日原文与中国社会科学网12月11日刊载一致。中心住所为北京，公告未单列科研岗人数、工作地点、编制、户籍及博士后出站口径。",
       "deadline": "2026-12-18",
       "deadlineLabel": "2026-12-18（未注明具体时刻）",
@@ -211,7 +239,7 @@ window.RADAR_PUBLIC_JOBS={
       "verification": "已核雇主 JOE 原文和院网招聘启事。两渠道材料和截止不同，申请能否互认待核。",
       "summary": "工作地点北京，招助理教授、副教授、教授，经济和金融各方向开放。初级候选人应在2027年8月前获博士学位。按 JOE 启事发邮件提交求职信、简历、求职论文、教学评价、成绩单和3封推荐信。",
       "firstSeenAt": "2026-12-10T00:32:30.823Z",
-      "checkedAt": "2026-12-18T00:36:42.316Z"
+      "checkedAt": "2026-12-19T00:59:35.872Z"
     },
     {
       "id": "bnu-business-economics-joe-2027-111478698",
@@ -669,11 +697,11 @@ window.RADAR_PUBLIC_JOBS={
       "publishedAt": "2026-12-01",
       "deadline": "2026-12-20",
       "deadlineLabel": "JOE 列12月20日截止；雇主正文建议此前交齐材料，并称审至招满",
-      "status": "雇主发布；网申实时受理与招满情况待核",
+      "status": "按雇主公告12月20日截止，网申实时受理待核",
       "verification": "AEA JOE 招聘公告列北京、全球价值链研究院和贸易方向；博士后出站及聘任细则待核。",
       "summary": "北京；全职助理教授。须在学校招聘网申报，同时按公告邮件递交材料并通过 JOE 提交；由三位推荐人将推荐信发至公告指定邮箱。材料包括求职信、成绩单或授课清单、简历、研究陈述和研究样稿。",
       "firstSeenAt": "2026-12-02T13:27:16Z",
-      "checkedAt": "2026-12-17T00:15:54.042Z"
+      "checkedAt": "2026-12-19T00:59:35.872Z"
     },
     {
       "id": "blcu-business-economic-research-faculty-2027-batch1",
@@ -697,11 +725,11 @@ window.RADAR_PUBLIC_JOBS={
       "publishedAt": "2026-10-22",
       "deadline": "2026-12-18",
       "deadlineLabel": "11月21日至12月18日仍可提交申请；是否组织第二批考核视岗位需求",
-      "status": "学校及管理学院确认补投至12月18日；第二批考核待定",
+      "status": "公告补投期已于12月18日结束，第二批考核待定",
       "verification": "校级公告明确补充提交期，并允许2027年出站博士后应聘专任教师。分岗附件需验证码，学校将视首批录用情况和岗位需求决定是否组织第二批考核。",
       "summary": "北京。第一批报名已结束，12月18日仍可通过学校招聘系统补投。出站博士后须在2027年7月15日前完成出站并取得博士后证书。管理学院已发布官方分岗说明，工商管理学岗位备注含经济学相关背景；具体专业审核、名额及第二批考核待核。",
       "firstSeenAt": "2026-12-02T13:27:16Z",
-      "checkedAt": "2026-12-18T00:36:42.316Z"
+      "checkedAt": "2026-12-19T00:59:35.872Z"
     },
     {
       "id": "bjtu-sem-applied-economics-recruitment-lead-2026",
@@ -1018,7 +1046,7 @@ window.RADAR_PUBLIC_JOBS={
       "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478595",
       "publishedAt": "2026-11-24",
       "firstSeenAt": "2026-11-25T00:29:19Z",
-      "checkedAt": "2026-12-18T00:36:42.316Z",
+      "checkedAt": "2026-12-19T00:59:35.872Z",
       "status": "按公告申请期限未到；实时受理状态待核",
       "verification": "院系在 AEA JOE 发布的岗位原文已核；校内招聘系统和既有转载岗位的对应关系待核",
       "deadline": "2027-01-10",
@@ -1312,8 +1340,8 @@ window.RADAR_PUBLIC_JOBS={
       "url": "https://www.csrc.gov.cn/csrc/c100082/c7672196/content.shtml",
       "publishedAt": "2026-11-20",
       "firstSeenAt": "2026-11-24T08:52:21+08:00",
-      "checkedAt": "2026-12-15T01:19:00.450Z",
-      "status": "按公告接收简历",
+      "checkedAt": "2026-12-19T00:59:35.872Z",
+      "status": "按证监会公告12月20日截止，邮件实时受理待核",
       "verification": "官方公告",
       "deadline": "2026-12-20",
       "deadlineLabel": "12月20日；未列时刻",
@@ -2075,6 +2103,10 @@ window.RADAR_PUBLIC_JOBS={
     {
       "checkedAt": "2026-12-18T00:36:42.316Z",
       "summary": "核对AEA JOE北京工作地点28条、国经中心和矿大北京截止、社科院总公告与附件及重点校院，新增首经贸第五届引才论坛官方会后核验。央财及北语分岗附件、部分研究所独立入口和中石油集团网申仍受限。"
+    },
+    {
+      "checkedAt": "2026-12-19T00:59:35.872Z",
+      "summary": "复核AEA JOE北京工作地点28条、社科院总公告与附件、国经中心及矿大北京补投状态。补录北方工业大学经济管理学院历史批次及人大经济学院企业经济学教师待核转载。央财和北语分岗附件、部分所院独立入口和中石油集团平台仍受限。"
     }
   ]
 };
