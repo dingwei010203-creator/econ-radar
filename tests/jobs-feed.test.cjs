@@ -5,7 +5,7 @@ const { runInNewContext } = require('node:vm');
 
 const read = file => readFileSync(join(__dirname, '..', 'web', file), 'utf8');
 const source = read('jobs.js');
-const mergeSource = source.slice(source.indexOf('function mergeFeed(local)'), source.indexOf('try{const stored='));
+const mergeSource = source.slice(source.indexOf('function mergeFeed(local)'), source.indexOf('async function persist(next)'));
 const window = {};
 runInNewContext(read('public-jobs.js'), { window });
 const publicItems = window.RADAR_PUBLIC_JOBS.items;

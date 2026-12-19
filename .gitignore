@@ -1,0 +1,15 @@
+*.xlsx
+*.xls
+*.csv
+*.encrypted.json
+*.backup.json
+*.private.json
+*.db
+*.sqlite*
+.env
+.env.*
+node_modules/
+private/
+backups/
+data/reference-seed.json
+web/references/*.xlsx

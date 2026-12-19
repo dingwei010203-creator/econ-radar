@@ -1,6 +1,6 @@
 (function(root){
 'use strict';
-const stages=['待准备','准备材料','已投递','笔试','面试','Job talk','已获 Offer','已结束'];
+const stages=['未记录进度','待准备','准备材料','已投递','笔试','面试','Job talk','已获 Offer','已结束'];
 const materials=['个人简历','求职信','代表作 / JMP','研究计划','教学陈述','学历证明'];
 function today(){return new Intl.DateTimeFormat('en-CA',{timeZone:'Asia/Shanghai',year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date());}
 function validDate(s){return typeof s==='string'&&/^\d{4}-\d{2}-\d{2}$/.test(s)&&!Number.isNaN(Date.parse(s+'T00:00:00Z'))&&new Date(s+'T00:00:00Z').toISOString().slice(0,10)===s;}
@@ -8,11 +8,13 @@ function days(s,now=today()){return validDate(s)?Math.round((Date.parse(s+'T00:0
 function safeURL(s){try{const u=new URL(s);return ['http:','https:'].includes(u.protocol)&&!u.username&&!u.password?u.href:'';}catch{return '';}}
 function id(){return globalThis.crypto?.randomUUID?.()||Date.now().toString(36)+'-'+Math.random().toString(36).slice(2);}
 function newJob(data={}){return {id:id(),school:'',department:'',role:'',city:'',field:'',url:'',deadline:'',stage:'待准备',priority:'普通',appliedAt:'',interviewAt:'',followupAt:'',referenceMethod:'未确认',referenceDue:'',referenceState:'未联系',materials:[],notes:'',source:'手动添加',verified:false,salary:'',tenure:'',teaching:'',history:[],createdAt:new Date().toISOString(),...data};}
-const fields=['school','department','role','city','field','url','deadline','stage','priority','appliedAt','interviewAt','followupAt','referenceMethod','referenceDue','referenceState','notes','source','salary','tenure','teaching'];
+const fields=['feedId','submission','school','department','role','city','field','url','deadline','stage','priority','appliedAt','interviewAt','followupAt','referenceMethod','referenceDue','referenceState','notes','source','salary','tenure','teaching'];
 function validateJob(x){
  if(!x||typeof x!=='object'||Array.isArray(x)||typeof x.id!=='string'||!x.id||x.id.length>150)throw Error('记录编号无效');
  const j=newJob({id:x.id});
  for(const k of fields){if(x[k]!==undefined){if(typeof x[k]!=='string'||x[k].length>20000)throw Error('字段格式不正确：'+k);j[k]=x[k];}}
+ if (!['unknown','submitted','not_applied'].includes(j.submission))
+   j.submission=j.appliedAt||['已投递','笔试','面试','Job talk','已获 Offer'].includes(j.stage)?'submitted':j.stage==='已结束'?'unknown':'not_applied';
  if(!j.school.trim())throw Error('请填写学校或机构');
  if(!stages.includes(j.stage))throw Error('投递阶段无效');
  for(const k of ['deadline','appliedAt','interviewAt','followupAt','referenceDue'])if(j[k]&&!validDate(j[k]))throw Error('日期无效：'+k);
@@ -28,7 +30,7 @@ function tasks(jobs,now=today(),horizon=14){
  const list=[];
  for(const j of jobs){if(['已结束','已获 Offer'].includes(j.stage))continue;
   const targets=[['followupAt','跟进'],['interviewAt',j.stage==='Job talk'?'Job talk':'面试'],['referenceDue','推荐信']];
-  if(['待准备','准备材料'].includes(j.stage))targets.push(['deadline','投递截止']);
+  if(j.submission!=='submitted'&&['未记录进度','待准备','准备材料'].includes(j.stage))targets.push(['deadline','投递截止']);
   for(const [key,label] of targets){if(key==='referenceDue'&&j.referenceState==='已完成')continue;const d=days(j[key],now);if(d!==null&&d<=horizon)list.push({id:j.id,school:j.school,date:j[key],label,days:d});}
  }
  return list.sort((a,b)=>a.date.localeCompare(b.date));

@@ -1,11 +1,82 @@
 <!doctype html>
-<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Econ Radar · 经济学求职与会议</title><link rel="stylesheet" href="jobs.css?v=20261124-agenda"><script src="reference-data.js" defer></script><script src="conference-data.js" defer></script><script src="public-jobs.js" defer></script><script src="core.js" defer></script><script src="jobs.js?v=20261203-job-ids" defer></script></head>
+<html lang="zh-CN"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; connect-src 'self'; img-src 'self' data:; form-action 'none'; object-src 'none'; base-uri 'none'; frame-src 'none'">
+<title>教职投递工作台 · Econ Radar</title>
+<link rel="stylesheet" href="desk.css?v=1219b">
+<link rel="stylesheet" href="jobs.css?v=1219b">
+<script src="core.js?v=1219b" defer></script>
+<script src="vault.js?v=1219b" defer></script>
+<script src="jobs.js?v=1219b" defer></script>
+<script src="desk.js?v=1219b" defer></script>
+</head>
 <body>
-<aside class="sidebar"><a class="brand" href="index.html"><span class="brandmark">e.</span><span>ECON RADAR<small>经济学人的工作台</small></span></a><div class="section-label">招聘与会议</div><nav aria-label="主导航"><button data-tab="feed" class="nav-featured active">◎　招聘信息 <span id="feed-count">0</span></button><button data-tab="conferences">↗　会议信息</button><button data-tab="jobs">▤　我的投递 <span id="job-count">0</span></button><button data-tab="overview">◈　我的日程</button><button data-tab="consultations">◷　咨询记录</button><button data-tab="references">▧　历史参考库</button><button data-tab="resources">▱　模板与经验</button><button data-tab="settings">⚙　来源与备份</button></nav><div class="sidebar-foot"><span class="dot"></span> 公开页面 · 本机记录<p>网页与仓库公开。你的日程与记录保存在本浏览器。<br>换设备前，请导出备份。</p><button id="side-backup" class="subtle">导出我的备份 ↗</button></div></aside>
-<main><header><div><div class="eyebrow" id="today"></div><h1 id="page-title">招聘信息</h1><p id="page-subtitle">重点机构招聘与研究岗位，汇集于此。</p></div><button class="primary" id="add-job">＋ 新建申请</button></header>
-<div id="storage-warning" class="notice danger" hidden></div><div id="mode-note" class="notice"></div><div id="main-content"></div><footer>历史附件只提供线索；招聘条件与截止日期以你核实后的原文为准。个人记录不会自动发送给任何学校。</footer></main>
-<dialog id="editor"><form id="job-form"><div class="dialog-head"><div><div class="eyebrow">APPLICATION</div><h2 id="editor-title">新建申请</h2></div><button type="button" data-close aria-label="关闭">✕</button></div><input type="hidden" name="id"><div class="form-grid">
-<label>学校 / 机构 *<input name="school" required maxlength="300"></label><label>学院 / 部门<input name="department" maxlength="300"></label><label>岗位<input name="role" placeholder="助理教授、讲师、博士后…"></label><label>城市<input name="city"></label><label>研究方向<input name="field"></label><label>优先级<select name="priority"><option>普通</option><option>优先</option><option>备选</option></select></label><label class="wide">招聘原文链接<input name="url" type="url" placeholder="https://…"></label><label>投递截止日期<input name="deadline" type="date"></label><label>投递阶段<select name="stage" id="stage-options"></select></label><label>投递日期<input name="appliedAt" type="date"></label><label>面试 / Job talk 日期<input name="interviewAt" type="date"></label><label>下次跟进日期<input name="followupAt" type="date"></label><label>推荐信截止日期<input name="referenceDue" type="date"></label><label>推荐信提交方式<select name="referenceMethod"><option>未确认</option><option>推荐人邮件发送</option><option>AEA 系统</option><option>学校系统</option><option>本人提交</option><option>无需推荐信</option></select></label><label>推荐信状态<select name="referenceState"><option>未联系</option><option>已联系</option><option>待发送</option><option>已完成</option></select></label>
+<header class="topbar">
+  <div class="top-inner">
+    <button class="brand plain" data-tab="feed"><span class="brand-icon" data-icon="cap"></span>教职投递工作台</button>
+    <nav aria-label="主导航">
+      <button data-tab="feed">招聘信息</button><button data-tab="conferences">会议征稿</button>
+      <button data-tab="jobs">我的投递</button><button data-tab="overview">我的日程</button>
+      <details id="more"><summary>更多 <span data-icon="down"></span></summary>
+        <div><button data-tab="consultations">咨询记录</button><button data-tab="resources">求职资料</button>
+        <button data-tab="settings">来源与备份</button></div>
+      </details>
+    </nav>
+    <button id="lock" class="private plain"><span data-icon="lock"></span><span id="lockText">解锁记录</span></button>
+  </div>
+</header>
+<main>
+<div id="storage-warning" role="alert" hidden></div>
+<div id="desk">
+  <section class="heading"><div><h1>招聘与投递</h1><p id="checked" aria-live="polite">正在读取招聘快照…</p></div>
+    <button class="primary" id="create"><span data-icon="plus"></span>新建申请</button></section>
+  <section class="overview" aria-label="记录概览">
+    <button class="metric" data-metric="all"><span class="metric-icon blue" data-icon="cap"></span><span><span class="metric-label">招聘公告</span><strong id="total">—</strong></span></button>
+    <button class="metric" data-metric="submitted"><span class="metric-icon green" data-icon="check"></span><span><span class="metric-label">已投递</span><strong id="submitted">—</strong></span></button>
+    <button class="metric" data-metric="follow"><span class="metric-icon gold" data-icon="clock"></span><span><span class="metric-label">待跟进</span><strong id="follow">—</strong></span></button>
+  </section>
+  <section class="panel" aria-label="投递记录表">
+    <div class="table-tools">
+      <label class="search"><span data-icon="search"></span><input id="q" type="search" autocomplete="off" spellcheck="false" aria-label="搜索招聘与投递" placeholder="搜索院校、学院、岗位或备注"></label>
+      <div class="tool-right"><span class="row-count" id="count"></span>
+        <label class="filter"><select id="range" aria-label="公告范围">
+          <option value="verified">岗位公告</option><option value="all">全部公告</option><option value="soon">14 天内到期</option>
+          <option value="new">最近 7 天收录</option><option value="forum">论坛与宣讲</option><option value="pending">待核线索</option>
+          <option value="past">已过所列日期</option><option value="mine">匹配我的关键词</option>
+        </select><span data-icon="down"></span></label>
+        <label class="filter"><span data-icon="filter"></span><select id="status" aria-label="筛选投递状态"><option value="all">全部状态</option><option value="unknown">待确认</option><option value="not_applied">未投递</option><option value="submitted">已投递</option><option value="follow">待跟进</option></select><span data-icon="down"></span></label>
+      </div>
+    </div>
+    <div class="table-wrap"><table>
+      <colgroup><col class="school-col"><col class="link-col"><col class="status-col"><col class="progress-col"></colgroup>
+      <thead><tr><th>院校 / 机构</th><th>链接</th><th>是否投递</th><th>后续进度</th></tr></thead>
+      <tbody id="results"></tbody>
+    </table></div>
+    <div class="empty" id="empty" hidden><p>没有符合条件的记录</p><button class="secondary" id="reset">清除筛选</button></div>
+    <div class="table-foot"><span id="foot"></span><button id="up" class="plain">返回顶部</button></div>
+  </section>
+</div>
+<div id="aux" hidden><header><div><h1 id="page-title"></h1><p id="page-subtitle"></p></div><button class="primary" id="add-job">＋ 新建申请</button></header>
+<div id="main-content"></div></div>
+<footer><span>Econ Radar</span><span id="privacy"></span><button class="plain" data-tab="settings">备份与恢复</button></footer>
+</main>
+<dialog id="gate" class="editor"><form id="unlock" autocomplete="off">
+  <div class="editor-head"><h2 id="gateTitle">解锁个人记录</h2><button type="button" class="icon-button" data-close aria-label="关闭" data-icon="x"></button></div>
+  <div class="editor-fields">
+    <p id="gateInfo"></p>
+    <label>本机密码<input id="pass" type="password" required maxlength="512" autocomplete="off"></label>
+    <label id="confirmLine">再次输入密码<input id="confirmPass" type="password" maxlength="512" autocomplete="off"></label>
+    <p id="legacyInfo" hidden>检测到旧版浏览器记录。解锁后可在「来源与备份」中导入并加密。</p>
+    <p id="gateError" class="error" role="alert"></p>
+  </div>
+  <div class="editor-foot"><button type="button" class="secondary" id="restore">从加密备份恢复</button><button class="primary" type="submit" id="enter">解锁</button></div>
+</form></dialog>
+<input type="file" accept=".json" id="restoreFile" hidden>
+<dialog id="detail" class="editor"></dialog>
+<dialog id="editor"><form id="job-form" autocomplete="off"><div class="dialog-head"><div><div class="eyebrow">APPLICATION</div><h2 id="editor-title">新建申请</h2></div><button type="button" data-close aria-label="关闭">✕</button></div><input type="hidden" name="id"><div class="form-grid">
+<label>学校 / 机构 *<input name="school" required maxlength="300"></label><label>学院 / 部门<input name="department" maxlength="300"></label><label>岗位<input name="role" placeholder="助理教授、讲师、博士后…"></label><label>城市<input name="city"></label><label>研究方向<input name="field"></label><label>优先级<select name="priority"><option>普通</option><option>优先</option><option>备选</option></select></label><label class="wide">招聘原文链接<input name="url" type="url" placeholder="https://…"></label><label>投递截止日期<input name="deadline" type="date"></label><label>是否投递<select id="advancedStatus" name="submission"><option value="unknown">待确认</option><option value="not_applied">未投递</option><option value="submitted">已投递</option></select></label><label>投递阶段<select name="stage" id="stage-options"></select></label><label>投递日期<input name="appliedAt" type="date"></label><label>面试 / Job talk 日期<input name="interviewAt" type="date"></label><label>下次跟进日期<input name="followupAt" type="date"></label><label>推荐信截止日期<input name="referenceDue" type="date"></label><label>推荐信提交方式<select name="referenceMethod"><option>未确认</option><option>推荐人邮件发送</option><option>AEA 系统</option><option>学校系统</option><option>本人提交</option><option>无需推荐信</option></select></label><label>推荐信状态<select name="referenceState"><option>未联系</option><option>已联系</option><option>待发送</option><option>已完成</option></select></label>
 <fieldset class="wide"><legend>已准备的材料</legend><div id="material-options" class="checks"></div></fieldset><label class="wide check"><input name="verified" type="checkbox">我已打开招聘原文，核实此岗位与填写的日期</label><label class="wide">私人备注 / 下一步<textarea name="notes" rows="4" placeholder="需要做什么、联系人、面试反馈…"></textarea></label><details class="wide"><summary>待遇与工作条件（填写已核实的信息）</summary><div class="form-grid"><label>待遇<input name="salary" placeholder="金额、税前税后、年份"></label><label>考核与聘期<input name="tenure"></label><label class="wide">教学和其他要求<input name="teaching"></label></div></details><input type="hidden" name="source"><div id="job-history" class="wide muted"></div></div><p id="form-error" class="error" role="alert"></p><div class="dialog-actions"><button type="button" id="delete-job" class="danger-text">删除申请</button><span class="spacer"></span><button type="button" data-close>取消</button><button class="primary" type="submit">保存申请</button></div></form></dialog>
-<dialog id="detail"><div class="dialog-head"><h2>历史参考原文</h2><button data-close aria-label="关闭">✕</button></div><div id="detail-body"></div><div class="dialog-actions"><button data-close>关闭</button></div></dialog><input id="import-file" type="file" accept=".json,.csv" hidden><div id="toast" role="status" aria-live="polite"></div>
-<dialog id="planner-editor"><form id="planner-form"><div class="dialog-head"><h2 id="planner-title">新建日程</h2><button type="button" data-close aria-label="关闭">✕</button></div><div id="planner-fields" class="form-grid"></div><p id="planner-error" class="error" role="alert"></p><div class="dialog-actions"><button type="button" id="planner-delete" class="danger-text">删除记录</button><span class="spacer"></span><button type="button" data-close>取消</button><button class="primary">保存</button></div></form></dialog></body></html>
+<input id="import-file" type="file" accept=".json,.csv" hidden><div id="toast" role="status" aria-live="polite"></div>
+<dialog id="planner-editor"><form id="planner-form" autocomplete="off"><div class="dialog-head"><h2 id="planner-title">新建日程</h2><button type="button" data-close aria-label="关闭">✕</button></div><div id="planner-fields" class="form-grid"></div><p id="planner-error" class="error" role="alert"></p><div class="dialog-actions"><button type="button" id="planner-delete" class="danger-text">删除记录</button><span class="spacer"></span><button type="button" data-close>取消</button><button class="primary">保存</button></div></form></dialog></body></html>
