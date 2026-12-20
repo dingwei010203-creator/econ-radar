@@ -1,8 +1,64 @@
 /* Public recruitment information only. Do not add personal records. */
 window.RADAR_PUBLIC_JOBS={
   "version": 1,
-  "lastCompletedAt": "2026-12-19T00:59:35.872Z",
+  "lastCompletedAt": "2026-12-20T00:53:48.000Z",
   "items": [
+    {
+      "id": "pku-inse-international-development-research-specialist-dec2026",
+      "title": "北京大学新结构经济学研究院国际发展合作部：研究专员（1人）",
+      "sourceName": "北京大学人事部",
+      "url": "https://hr.pku.edu.cn/rczp/xzjf/ldhtzp/b1e9280f79a24083a8cfd7ad9968c48f.htm",
+      "publishedAt": "2026-12-14",
+      "deadline": "2026-12-22",
+      "deadlineLabel": "2026年12月22日邮件报名截止，时刻未注明",
+      "status": "新发现的12月14日正式公告，按公告处于申请期",
+      "verification": "人事部原公告列岗位、期限及材料。劳务派遣，无北大事业编制，不解决北京户口。年龄及博士后出站条件未单列。",
+      "summary": "校内外公开招聘，相关专业硕士及以上，要求中、英、法文写作能力，有数字经济、能源或园区项目经验优先。工作含国际智库项目、政策研究和研究报告。邮件提交简历、求职陈述、成果或研究报告、两封推荐信或两位推荐人联系方式及学历学位证明。",
+      "firstSeenAt": "2026-12-20T00:53:48.000Z",
+      "checkedAt": "2026-12-20T00:53:48.000Z"
+    },
+    {
+      "id": "ruc-rmbs-international-business-faculty-2027",
+      "title": "中国人民大学商学院国际商务系：2027年教师招聘（2人）",
+      "url": "https://www.rmbs.ruc.edu.cn/szyky/rczp/ndjszp/46a113dff27c496482c05e0970aeb81f.htm",
+      "sourceName": "中国人民大学商学院年度教师招聘",
+      "publishedAt": "2026-11-20",
+      "deadline": "2027-12-31",
+      "deadlineLabel": "岗位有效期至2027年12月31日，滚动招聘，招满即止",
+      "status": "旧公告本轮核实补录，滚动招聘，实时名额待确认",
+      "verification": "学院分岗公告列招聘对象、专业及公告有效期。具体出站节点、校区、材料清单、推荐信和编制未单列。",
+      "summary": "教职2人。要求博士，研究方向为数智国际商务、国际贸易。专业含理论经济学（0201）、应用经济学（0202）、管理科学与工程、工商管理学。面向调动、博士后出站、海外留学回国等。讲师一般不超过38周岁，副教授一般不超过40周岁，教授一般不超过45周岁。可按院方公告所列渠道联系应聘。",
+      "firstSeenAt": "2026-12-20T00:53:48.000Z",
+      "checkedAt": "2026-12-20T00:53:48.000Z"
+    },
+    {
+      "id": "ruc-rmbs-finance-faculty-2027",
+      "title": "中国人民大学商学院财务与金融系：2027年教师招聘（1人）",
+      "url": "https://www.rmbs.ruc.edu.cn/szyky/rczp/ndjszp/c59c289d42874074b5460efba0cc8350.htm",
+      "sourceName": "中国人民大学商学院年度教师招聘",
+      "publishedAt": "2026-11-20",
+      "deadline": "2027-12-31",
+      "deadlineLabel": "岗位有效期至2027年12月31日，滚动招聘，招满即止",
+      "status": "旧公告本轮核实补录，滚动招聘，实时名额待确认",
+      "verification": "学院分岗公告列招聘对象、专业及公告有效期。具体出站节点、校区、材料清单、推荐信和编制未单列。",
+      "summary": "教职1人。要求博士，研究方向为公司财务、气候金融、资本市场、资产定价、金融科技。专业含理论经济学（0201）、应用经济学（0202）、管理科学与工程、工商管理学、会计。面向调动、博士后出站、海外留学回国等。讲师一般不超过38周岁，副教授一般不超过40周岁，教授一般不超过45周岁。可按院方公告所列渠道联系应聘。",
+      "firstSeenAt": "2026-12-20T00:53:48.000Z",
+      "checkedAt": "2026-12-20T00:53:48.000Z"
+    },
+    {
+      "id": "ruc-rmbs-org-hr-faculty-2027",
+      "title": "中国人民大学商学院组织与人力资源系：2027年教师招聘（2人）",
+      "url": "https://www.rmbs.ruc.edu.cn/szyky/rczp/ndjszp/16884fb15c3f4f11b03d7157cc92c0e6.htm",
+      "sourceName": "中国人民大学商学院年度教师招聘",
+      "publishedAt": "2026-11-20",
+      "deadline": "2027-12-31",
+      "deadlineLabel": "岗位有效期至2027年12月31日，滚动招聘，招满即止",
+      "status": "旧公告本轮核实补录，滚动招聘，实时名额待确认",
+      "verification": "学院分岗公告列招聘对象、专业及公告有效期。具体出站节点、校区、材料清单、推荐信和编制未单列。",
+      "summary": "教职2人。要求博士，研究方向为人力资源管理与组织行为学。专业含理论经济学（0201）、应用经济学（0202）、管理科学与工程、工商管理学。面向调动、博士后出站、海外留学回国等。讲师一般不超过38周岁，副教授一般不超过40周岁，教授一般不超过45周岁。可按院方公告所列渠道联系应聘。",
+      "firstSeenAt": "2026-12-20T00:53:48.000Z",
+      "checkedAt": "2026-12-20T00:53:48.000Z"
+    },
     {
       "id": "ncut-sem-digital-economy-faculty-2026-batch3",
       "title": "北方工业大学经济管理学院：数字经济等数智化管理交叉方向教师",
@@ -71,7 +127,7 @@ window.RADAR_PUBLIC_JOBS={
       "verification": "学校官网确认人力资源处、党委教师工作部主办。公开网页未列发布日期、报名入口、申请材料、分论坛方向及国内学者、在站或出站博士后资格。",
       "summary": "北京主论坛，现场地点为国际交流大厦A座二层报告厅。议程包括学校引才政策解读、博士后经验交流及分论坛；分论坛安排见校方通知。活动报名与正式岗位申请分开。",
       "firstSeenAt": "2026-12-15T01:19:00.450Z",
-      "checkedAt": "2026-12-15T01:19:00.450Z"
+      "checkedAt": "2026-12-20T00:53:48.000Z"
     },
     {
       "id": "ruc-econ-postdoc-2026-27-fall-dec04",
@@ -145,17 +201,17 @@ window.RADAR_PUBLIC_JOBS={
     },
     {
       "id": "blcu-regional-country-collab-faculty-2027-batch1",
-      "title": "北京语言大学区域国别协同创新中心：教学科研岗（分岗转载待核）",
-      "sourceName": "北京语言大学人事处；高校人才网分岗转载",
+      "title": "北京语言大学区域国别协同创新中心：第一批事业编教学科研岗",
+      "sourceName": "北京语言大学人事处及正式岗位附件",
       "url": "https://renshi.blcu.edu.cn/info/1048/3202.htm",
       "publishedAt": "2026-11-10",
       "deadline": "2026-12-31",
-      "deadlineLabel": "校级第一批12月31日截止；分岗待核",
-      "status": "校级招聘已核；分岗转载待官方核验",
-      "verification": "校人事正文与单位名称已核；原附件下载为验证码页，分岗转载列1名、博士及理论/应用经济学等。北京本部或海南国际学院的具体安排待确认。",
-      "summary": "首批事业编制招聘2027年应届生及2027年出站博士后，后者须为全职在站人员。年龄一般不超过38周岁。校网要求上传学历学位、社保、个税和英语水平等材料。",
+      "deadlineLabel": "2026年12月31日网上报名截止，时刻未注明",
+      "status": "正式分岗附件已核，工作校区待确认",
+      "verification": "已读取校人事公告附招聘需求表。学校统一说明拟聘地点由单位和学校安排为北京本部或海南国际学院，分岗附件未列地点，不能确认校区。",
+      "summary": "第一批事业编教学科研岗，博士1人。附件列经济学、中国语言文学、外国语言文学、新闻传播学、历史学类。2027届应届毕业生或2027年出站且全职在站的博士后可按公告申报，年龄一般不超过38周岁。经校招聘网提交，材料按校公告。",
       "firstSeenAt": "2026-12-12T00:43:33.841Z",
-      "checkedAt": "2026-12-14T00:55:58.071Z"
+      "checkedAt": "2026-12-20T00:53:48.000Z"
     },
     {
       "id": "btch-admin-core-2027-batch1",
@@ -165,11 +221,11 @@ window.RADAR_PUBLIC_JOBS={
       "publishedAt": "2026-12-09",
       "deadline": "2026-12-20",
       "deadlineLabel": "12月20日网申截止；未注明时刻",
-      "status": "本轮新发现；官方岗位表已核",
+      "status": "12月20日为公告所列网申截止日，实时受理待核",
       "verification": "核对北京人社原公告及xlsx分岗第1行。招聘为管理岗位九级；具体编制政策及出站证明节点需按用人单位要求确认。",
       "summary": "北京，硕士及以上，经济学0201/0202等，38周岁及以下，英语六级。应届毕业生可报，社会人员仅限2027年出站博士后；院级公告列博士后进京落户条件。官网招聘系统交电子简历，管理类岗位包含笔试和面试。",
       "firstSeenAt": "2026-12-12T00:43:33.841Z",
-      "checkedAt": "2026-12-13T00:31:25.976Z"
+      "checkedAt": "2026-12-20T00:53:48.000Z"
     },
     {
       "id": "safe-reserve-investment-research-2027-batch1",
@@ -205,7 +261,7 @@ window.RADAR_PUBLIC_JOBS={
       "sourceName": "中国国际经济交流中心官网滚动新闻",
       "url": "https://www.cciee.org.cn/gdxx_158050/202612/t20261210_6083799.html",
       "firstSeenAt": "2026-12-11T04:07:03.354Z",
-      "checkedAt": "2026-12-19T00:59:35.872Z",
+      "checkedAt": "2026-12-20T00:53:48.000Z",
       "status": "公告报名期已于12月18日结束，未查到延期",
       "verification": "中心官网12月10日原文与中国社会科学网12月11日刊载一致。中心住所为北京，公告未单列科研岗人数、工作地点、编制、户籍及博士后出站口径。",
       "deadline": "2026-12-18",
@@ -334,10 +390,10 @@ window.RADAR_PUBLIC_JOBS={
       "deadline": null,
       "deadlineLabel": "转载岗位表列 2027-02-28，时刻未注明；待官方核验",
       "status": "旧批次漏项补录；转载待官方核验",
-      "verification": "校级公告已核，要求出站人员于2027年10月31日前完成出站手续。复查官方岗位附件仍要求验证码，网申未取得逐岗页面；方向、人数、分岗截止及020104能否申报均待官方核验。",
+      "verification": "校级公告正文已核。官方附件下载受限，转载岗位表第2页列区域经济学、数字经济学等、2人、2027年2月28日；未取得网申逐岗原文。020104能否报考待核。",
       "summary": "转载表列区域经济学、数字经济学等方向并拟招 2 人。校级公告列博士学历学位，年龄原则上不超过 38 周岁，出站博士后如获聘走六年非事业编预聘制。统一经学校招聘网申报；具体岗位和地点以官方附件为准。",
       "firstSeenAt": "2026-12-10T00:30:21.789Z",
-      "checkedAt": "2026-12-13T00:31:25.976Z"
+      "checkedAt": "2026-12-20T00:53:48.000Z"
     },
     {
       "id": "cnpc-etri-postdoc-energy-diplomacy-2027-lead",
@@ -628,7 +684,7 @@ window.RADAR_PUBLIC_JOBS={
       "status": "招聘信息已核；院网和 JOE 日期不一致",
       "verification": "院网11月23日发布，要求12月27日前邮件提交材料并列12月31日为申请截止；11月30日 AEA JOE 招聘公告列2027年2月28日。尚无正式延期说明。JOE：https://swlb1.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478634",
       "firstSeenAt": "2026-12-03T00:43:57Z",
-      "checkedAt": "2026-12-15T01:19:00.450Z",
+      "checkedAt": "2026-12-20T00:53:48.000Z",
       "id": "uibe-sie-labor-social-security-2027-111478634",
       "title": "对外经济贸易大学保险学院劳动经济与社会保障系：预聘轨教职",
       "summary": "北京；助理教授、副教授或教授。JOE 分岗列应用经济学、经济学、管理学、金融，研究和教学涉及养老金融、长期护理保险、社会保障与人力资源管理。院网要求初级申请人2027年8月前获博士，邮件递交求职信、简历、论文或发表样本、教学证明及3封推荐信。博士后出站条件待核。"
@@ -642,7 +698,7 @@ window.RADAR_PUBLIC_JOBS={
       "status": "招聘信息已核；院网和 JOE 日期不一致",
       "verification": "院网11月23日发布，要求12月27日前邮件提交材料并列12月31日为申请截止；11月30日 AEA JOE 招聘公告列2027年2月28日。尚无正式延期说明。JOE：https://swlb1.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478634",
       "firstSeenAt": "2026-12-03T00:43:57Z",
-      "checkedAt": "2026-12-15T01:19:00.450Z",
+      "checkedAt": "2026-12-20T00:53:48.000Z",
       "id": "uibe-sie-statistics-actuarial-2027-111478634",
       "title": "对外经济贸易大学保险学院统计与精算系：预聘轨教职",
       "summary": "北京；养老金融、精算及风险分析。JOE 分岗列统计、金融、数学及计算机等专业，经济学专业是否属于接收范围待核。院网要求初级申请人2027年8月前获博士，邮件递交求职信、简历、论文或发表样本、教学证明及3封推荐信。"
@@ -693,29 +749,29 @@ window.RADAR_PUBLIC_JOBS={
       "id": "uibe-rigvc-joe-2027-111478677",
       "title": "对外经济贸易大学全球价值链研究院：助理教授（国际贸易）",
       "sourceName": "AEA JOE（用人单位发布）",
-      "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478677&q=eNplj91qAkEMhd8l1xa2S-uFDyAU-g4hzqTrtDGzJLOWRXx3I3SK4N3Jd_JzcoHP4q3o5PtqXCfYXaAoUmrlzLDTRWQDP7z-VsvoTJaOnTpHU9VefrN0WdyXGIZxGLcvwwgbqFamoiQfT06qizZb0Xh6WOZ05oxfVTKbd5hIc8nUGD0ZnQ7yH9A4sTasKmtH8vcURnA2PIQRjwVryz01UtyWeQ76PoScabrnen2D6_UGQWFehQ%2C%2C",
+      "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478677",
       "publishedAt": "2026-12-01",
       "deadline": "2026-12-20",
       "deadlineLabel": "JOE 列12月20日截止；雇主正文建议此前交齐材料，并称审至招满",
-      "status": "按雇主公告12月20日截止，网申实时受理待核",
+      "status": "JOE所列12月20日截止，正文称滚动审理至招满，实际受理待核",
       "verification": "AEA JOE 招聘公告列北京、全球价值链研究院和贸易方向；博士后出站及聘任细则待核。",
-      "summary": "北京；全职助理教授。须在学校招聘网申报，同时按公告邮件递交材料并通过 JOE 提交；由三位推荐人将推荐信发至公告指定邮箱。材料包括求职信、成绩单或授课清单、简历、研究陈述和研究样稿。",
+      "summary": "北京全职助理教授，国际贸易方向。校招聘网必交，公告同时要求申请人邮件递交材料并通过 JOE 提交。三位推荐人需直接将推荐信及联系方式发送到公告指定邮件。材料包括求职信、相关课程成绩单（资深申请人交授课清单）、简历、研究陈述及研究样本。",
       "firstSeenAt": "2026-12-02T13:27:16Z",
-      "checkedAt": "2026-12-19T00:59:35.872Z"
+      "checkedAt": "2026-12-20T00:53:48.000Z"
     },
     {
       "id": "blcu-business-economic-research-faculty-2027-batch1",
       "title": "北京语言大学商学院、经济研究院：2027年事业编教学科研岗（第一批）",
-      "sourceName": "北京语言大学人事处；分岗信息转载",
-      "url": "https://renshi.blcu.edu.cn/info/1049/3192.htm",
+      "sourceName": "北京语言大学人事处及正式岗位附件",
+      "url": "https://renshi.blcu.edu.cn/info/1048/3202.htm",
       "publishedAt": "2026-11-10",
       "deadline": "2026-12-31",
-      "deadlineLabel": "校级公告12月31日截止",
-      "status": "校级招聘已核；院系分岗和校区待核",
-      "verification": "校人事11月10日公告及1048/3202同批页面均已核，官方附件仍为验证码页。分岗转载列教学科研1岗1人，另1人为辅导员。教研工作在北京本部还是海南国际学院未核定。",
-      "summary": "事业编制，公开转载的教学科研岗列理论经济学、应用经济学等、博士。校级面向2027应届及2027出站的全职在站人员，年龄一般不超过38岁。12月31日前经学校招聘系统申报。",
+      "deadlineLabel": "2026年12月31日网上报名截止，时刻未注明",
+      "status": "正式分岗附件已核，工作校区待确认",
+      "verification": "已读取校人事公告附招聘需求表。学校统一说明拟聘地点由单位和学校安排为北京本部或海南国际学院，分岗附件未列地点，不能确认校区。",
+      "summary": "第一批事业编教学科研岗，博士1人。附件列理论经济学、应用经济学、计算机科学与技术、工商管理、管理科学与工程类。2027届应届毕业生或2027年出站且全职在站的博士后可按公告申报，年龄一般不超过38周岁。经校招聘网提交，材料按校公告。",
       "firstSeenAt": "2026-12-02T13:27:16Z",
-      "checkedAt": "2026-12-14T00:55:58.071Z"
+      "checkedAt": "2026-12-20T00:53:48.000Z"
     },
     {
       "id": "cumtb-faculty-2027-supplementary-window",
@@ -902,30 +958,30 @@ window.RADAR_PUBLIC_JOBS={
     {
       "id": "ruc-business-trade-industrial-2027-repost",
       "title": "中国人民大学商学院贸易经济系：教师（产业经济方向）",
-      "sourceName": "粉笔资讯（转载待官方核验）",
-      "url": "https://www.fenbi.com/page/exam-information-detail/470729098556416",
+      "sourceName": "中国人民大学商学院年度教师招聘",
+      "url": "https://www.rmbs.ruc.edu.cn/szyky/rczp/ndjszp/3bf73a9b16544106b3458406441e3639.htm",
       "firstSeenAt": "2026-11-29T00:49:59Z",
-      "checkedAt": "2026-11-29T00:49:59Z",
-      "publishedAt": null,
-      "deadline": null,
-      "deadlineLabel": "转载列岗位有效期至2027年12月31日，滚动招满即止",
-      "status": "转载待官方核验；暂无可确认的最终截止",
-      "verification": "仅核转载文本；招聘系统未显示单岗原文，公告发布日期、实际地点和受理状态待核",
-      "summary": "转载列北京、1人、2027年教师招聘，要求产业组织研究背景，面向调动、博士后出站和海外留学回国等；讲师一般不超过38周岁。具体工作校区、申请材料、博士后出站时间和编制待核。"
+      "checkedAt": "2026-12-20T00:53:48.000Z",
+      "publishedAt": "2026-11-20",
+      "deadline": "2027-12-31",
+      "deadlineLabel": "岗位有效期至2027年12月31日，滚动招聘，招满即止",
+      "status": "院系原文已核，滚动招聘，实时名额待确认",
+      "verification": "学院分岗公告列招聘对象、专业及公告有效期。具体出站节点、校区、材料清单、推荐信和编制未单列。",
+      "summary": "教职1人。要求博士，研究方向为产业组织。专业含理论经济学（0201）、应用经济学（0202）、管理科学与工程、工商管理学。面向调动、博士后出站、海外留学回国等。讲师一般不超过38周岁，副教授一般不超过40周岁，教授一般不超过45周岁。可按院方公告所列渠道联系应聘。"
     },
     {
       "id": "ruc-business-trade-commercial-2027-repost",
       "title": "中国人民大学商学院贸易经济系：教师（商业经济方向）",
-      "sourceName": "粉笔资讯（转载待官方核验）",
-      "url": "https://www.fenbi.com/page/exam-information-detail/470729098294272",
+      "sourceName": "中国人民大学商学院年度教师招聘",
+      "url": "https://www.rmbs.ruc.edu.cn/szyky/rczp/ndjszp/027bff9d16424c23a561eb74ba7f21cf.htm",
       "firstSeenAt": "2026-11-29T00:49:59Z",
-      "checkedAt": "2026-11-29T00:49:59Z",
-      "publishedAt": null,
-      "deadline": null,
-      "deadlineLabel": "转载列岗位有效期至2027年12月31日，滚动招满即止",
-      "status": "转载待官方核验；暂无可确认的最终截止",
-      "verification": "仅核转载文本；招聘系统未显示单岗原文，公告发布日期、实际地点和受理状态待核",
-      "summary": "转载列北京、1人、2027年教师招聘，要求商业经济研究背景，面向调动、博士后出站和海外留学回国等；讲师一般不超过38周岁。具体工作校区、申请材料、博士后出站时间和编制待核。"
+      "checkedAt": "2026-12-20T00:53:48.000Z",
+      "publishedAt": "2026-11-20",
+      "deadline": "2027-12-31",
+      "deadlineLabel": "岗位有效期至2027年12月31日，滚动招聘，招满即止",
+      "status": "院系原文已核，滚动招聘，实时名额待确认",
+      "verification": "学院分岗公告列招聘对象、专业及公告有效期。具体出站节点、校区、材料清单、推荐信和编制未单列。",
+      "summary": "教职1人。要求博士，研究方向为商业经济。专业含理论经济学（0201）、应用经济学（0202）、管理科学与工程、工商管理学。面向调动、博士后出站、海外留学回国等。讲师一般不超过38周岁，副教授一般不超过40周岁，教授一般不超过45周岁。可按院方公告所列渠道联系应聘。"
     },
     {
       "id": "cufe-ccfd-faculty-2027-batch1",
@@ -1046,7 +1102,7 @@ window.RADAR_PUBLIC_JOBS={
       "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478595",
       "publishedAt": "2026-11-24",
       "firstSeenAt": "2026-11-25T00:29:19Z",
-      "checkedAt": "2026-12-19T00:59:35.872Z",
+      "checkedAt": "2026-12-20T00:53:48.000Z",
       "status": "按公告申请期限未到；实时受理状态待核",
       "verification": "院系在 AEA JOE 发布的岗位原文已核；校内招聘系统和既有转载岗位的对应关系待核",
       "deadline": "2027-01-10",
@@ -1340,8 +1396,8 @@ window.RADAR_PUBLIC_JOBS={
       "url": "https://www.csrc.gov.cn/csrc/c100082/c7672196/content.shtml",
       "publishedAt": "2026-11-20",
       "firstSeenAt": "2026-11-24T08:52:21+08:00",
-      "checkedAt": "2026-12-19T00:59:35.872Z",
-      "status": "按证监会公告12月20日截止，邮件实时受理待核",
+      "checkedAt": "2026-12-20T00:53:48.000Z",
+      "status": "12月20日为公告所列简历截止日，邮件实时受理待核",
       "verification": "官方公告",
       "deadline": "2026-12-20",
       "deadlineLabel": "12月20日；未列时刻",
@@ -1578,7 +1634,7 @@ window.RADAR_PUBLIC_JOBS={
       "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478552",
       "publishedAt": "2026-11-18",
       "firstSeenAt": "2026-11-20T06:30:40.246Z",
-      "checkedAt": "2026-12-17T00:15:54.042Z",
+      "checkedAt": "2026-12-20T00:53:48.000Z",
       "status": "公告列12月24日截止；实时受理待核",
       "verification": "AEA JOE招聘公告；与国际经济贸易学院为不同公告。博士后出站等具体聘任条件待单位核实。",
       "deadline": "2026-12-24",
@@ -1837,7 +1893,7 @@ window.RADAR_PUBLIC_JOBS={
       "url": "https://www.cifcm.cn/xwdt/yjydt/202611/16/2122133806940020737.html",
       "publishedAt": "2026-11-17",
       "firstSeenAt": "2026-10-29T11:58:01+08:00",
-      "checkedAt": "2026-12-18T00:36:42.316Z",
+      "checkedAt": "2026-12-20T00:53:48.000Z",
       "status": "12月6日24:00网申已结束；笔面试等后续通知待核",
       "verification": "用人单位官网已复核，公告仅接受网申，12月6日24:00截止。证监会11月17日原页面本轮未取得，暂未核到公开笔面试节点。",
       "deadline": "2026-12-06",
@@ -1865,7 +1921,7 @@ window.RADAR_PUBLIC_JOBS={
       "url": "https://shanghai.chinatax.gov.cn/xxgk/rsxx/202610/t481764.html",
       "publishedAt": "2026-10-15",
       "firstSeenAt": "2026-10-29T11:58:01+08:00",
-      "checkedAt": "2026-12-18T00:36:42.316Z",
+      "checkedAt": "2026-12-20T00:53:48.000Z",
       "status": "报名、确认缴费及笔试已结束；待公布成绩查询具体日期",
       "verification": "上海税务局转载官方报考指南；广州人社11月23日开考提醒复核打印和考试日期；北京市人社局人事考试服务频道列国考准考证入口",
       "deadline": "2026-11-29",
@@ -2107,6 +2163,10 @@ window.RADAR_PUBLIC_JOBS={
     {
       "checkedAt": "2026-12-19T00:59:35.872Z",
       "summary": "复核AEA JOE北京工作地点28条、社科院总公告与附件、国经中心及矿大北京补投状态。补录北方工业大学经济管理学院历史批次及人大经济学院企业经济学教师待核转载。央财和北语分岗附件、部分所院独立入口和中石油集团平台仍受限。"
+    },
+    {
+      "checkedAt": "2026-12-20T00:53:48.000Z",
+      "summary": "复核AEA JOE北京地点28条、社科院招聘总公告、人大商学院分岗、北语正式岗位附件及今日截止。补录北大新结构研究专员及人大商学院三项教职，修订北语及人大贸易经济系各两项。社科院若干所级入口、央财官方岗位附件及中石油平台仍受限。"
     }
   ]
 };
