@@ -1,7 +1,7 @@
 /* Public recruitment information only. Do not add personal records. */
 window.RADAR_PUBLIC_JOBS={
   "version": 1,
-  "lastCompletedAt": "2026-12-27T00:56:39.000Z",
+  "lastCompletedAt": "2026-12-28T00:10:27.000Z",
   "items": [
     {
       "id": "uibe-sie-2027-school-window-lead",
@@ -37,7 +37,7 @@ window.RADAR_PUBLIC_JOBS={
       "sourceName": "中国地质大学（北京）人事处及官方岗位附件",
       "url": "https://bm.cugb.edu.cn/rscnew/c/2026-12-23/864514.shtml",
       "firstSeenAt": "2026-12-25T00:18:21.000Z",
-      "checkedAt": "2026-12-27T00:56:39.000Z",
+      "checkedAt": "2026-12-28T00:10:27.000Z",
       "status": "官方分岗已核，按公告网申至12月31日；工作校区待确认",
       "verification": "已读学校12月23日公告及官方岗位表。经济管理学院经济学岗招聘3人，专业代码含西方经济学020104、财政学020203、金融学020204和劳动经济学020207。校方写明北京、雄安、海南一校三区安排，附件未列校区。",
       "deadline": "2026-12-31",
@@ -331,7 +331,7 @@ window.RADAR_PUBLIC_JOBS={
       "sourceName": "中国国际经济交流中心官网滚动新闻",
       "url": "https://www.cciee.org.cn/gdxx_158050/202612/t20261210_6083799.html",
       "firstSeenAt": "2026-12-11T04:07:03.354Z",
-      "checkedAt": "2026-12-27T00:56:39.000Z",
+      "checkedAt": "2026-12-28T00:10:27.000Z",
       "status": "公告报名期已于12月18日结束，未查到延期",
       "verification": "中心官网12月10日原文与中国社会科学网12月11日刊载一致。中心住所为北京，公告未单列科研岗人数、工作地点、编制、户籍及博士后出站口径。",
       "deadline": "2026-12-18",
@@ -345,7 +345,7 @@ window.RADAR_PUBLIC_JOBS={
       "sourceName": "南开大学金融学院发布于 AEA JOE；南开金融学院官网",
       "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478666",
       "firstSeenAt": "2026-12-11T00:54:20.322Z",
-      "checkedAt": "2026-12-22T00:49:53.000Z",
+      "checkedAt": "2026-12-28T00:10:27.000Z",
       "status": "后发 JOE 申请窗口已核，实际受理待确认",
       "verification": "用人单位12月8日 JOE 发布，正文与截止栏一致。11月17日院网旧公告列因CICE故障可邮件提交至12月4日。同一学院、职级与方向的两个现有来源均保留：https://finance.nankai.edu.cn/2026/1117/c34541a606946/page.htm。",
       "deadline": "2026-12-31",
@@ -379,7 +379,7 @@ window.RADAR_PUBLIC_JOBS={
       "verification": "已核雇主原文。工作地点为北京。推荐信份数、职级细分、编制及博士后出站口径待核。院网同日另有人才引进公告，两种入口能否互通待核。",
       "summary": "方向包括经济学、金融、国际贸易、数字经济和工商管理，JEL 分类包含劳动与人口经济学。通过 JOE 申请，材料清单列求职信、简历、推荐信、研究论文、成绩单、教学评价、求职论文。",
       "firstSeenAt": "2026-12-10T00:30:21.789Z",
-      "checkedAt": "2026-12-27T00:56:39.000Z"
+      "checkedAt": "2026-12-28T00:10:27.000Z"
     },
     {
       "id": "bnu-business-faculty-2027-dec09",
@@ -543,11 +543,11 @@ window.RADAR_PUBLIC_JOBS={
       "publishedAt": "2026-12-02",
       "deadline": "2026-12-27",
       "deadlineLabel": "12月27日截止，时刻未注明",
-      "status": "公告所列网申截止日为12月27日，具体时刻未公布；应届校招",
+      "status": "公告所列12月27日校招网申节点已过；未核实延期",
       "verification": "证监会公告核实资格、岗位和截止。公开校园就业信息标注工作城市北京；具体岗位地点以招聘平台为准。",
       "summary": "岗位涉及基金行业发展研究、备案、自律管理和风险监测，接受经济、金融等专业。本科及以上，面向2027年应届毕业生，博士年龄原则上不超过34周岁。通过公告指定平台网申。公告未列博士后出站报名通道。",
       "firstSeenAt": "2026-12-07T00:50:45Z",
-      "checkedAt": "2026-12-27T00:56:39.000Z"
+      "checkedAt": "2026-12-28T00:10:27.000Z"
     },
     {
       "id": "nankai-econ-postdoc-2027",
@@ -751,10 +751,10 @@ window.RADAR_PUBLIC_JOBS={
       "publishedAt": "2026-11-23",
       "deadline": "2026-12-27",
       "deadlineLabel": "12月27日院方要求邮件交材料；院网列12月31日，JOE列2027年2月28日，最终受理待核",
-      "status": "院网邮件说明列12月27日交材料；截止栏与JOE另列日期，实际受理待确认",
+      "status": "院网邮件材料节点12月27日已过；院网截止栏与 AEA JOE 仍列不同日期，是否继续受理待确认",
       "verification": "院网11月23日发布，要求12月27日前邮件提交材料并列12月31日为申请截止；11月30日 AEA JOE 招聘公告列2027年2月28日。尚无正式延期说明。JOE：https://swlb1.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478634",
       "firstSeenAt": "2026-12-03T00:43:57Z",
-      "checkedAt": "2026-12-27T00:56:39.000Z",
+      "checkedAt": "2026-12-28T00:10:27.000Z",
       "id": "uibe-sie-labor-social-security-2027-111478634",
       "title": "对外经济贸易大学保险学院劳动经济与社会保障系：预聘轨教职",
       "summary": "北京；助理教授、副教授或教授。JOE 分岗列应用经济学、经济学、管理学、金融，研究和教学涉及养老金融、长期护理保险、社会保障与人力资源管理。院网要求初级申请人2027年8月前获博士，邮件递交求职信、简历、论文或发表样本、教学证明及3封推荐信。博士后出站条件待核。"
@@ -765,10 +765,10 @@ window.RADAR_PUBLIC_JOBS={
       "publishedAt": "2026-11-23",
       "deadline": "2026-12-27",
       "deadlineLabel": "12月27日院方要求邮件交材料；院网列12月31日，JOE列2027年2月28日，最终受理待核",
-      "status": "院网邮件说明列12月27日交材料；截止栏与JOE另列日期，实际受理待确认",
+      "status": "院网邮件材料节点12月27日已过；院网截止栏与 AEA JOE 仍列不同日期，是否继续受理待确认",
       "verification": "院网11月23日发布，要求12月27日前邮件提交材料并列12月31日为申请截止；11月30日 AEA JOE 招聘公告列2027年2月28日。尚无正式延期说明。JOE：https://swlb1.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478634",
       "firstSeenAt": "2026-12-03T00:43:57Z",
-      "checkedAt": "2026-12-27T00:56:39.000Z",
+      "checkedAt": "2026-12-28T00:10:27.000Z",
       "id": "uibe-sie-statistics-actuarial-2027-111478634",
       "title": "对外经济贸易大学保险学院统计与精算系：预聘轨教职",
       "summary": "北京；养老金融、精算及风险分析。JOE 分岗列统计、金融、数学及计算机等专业，经济学专业是否属于接收范围待核。院网要求初级申请人2027年8月前获博士，邮件递交求职信、简历、论文或发表样本、教学证明及3封推荐信。"
@@ -1120,7 +1120,7 @@ window.RADAR_PUBLIC_JOBS={
       "deadline": "2026-12-24",
       "deadlineLabel": "线上12月24日截止；线下已于12月7日截止（北京时间）",
       "summary": "北京，12月28日报到，29日至30日举行主论坛及分论坛，线上线下结合。经济管理学院列应用经济学等方向。须取得国内外高校博士学位，原则上不超过40周岁，人文社科或成果突出可适当放宽；海内外知名机构2年以上科研经历优先。活动含引才政策宣讲与洽谈，尚在站人员和填报材料细节待核，参会登记与岗位申请分开。",
-      "checkedAt": "2026-12-26T00:21:42.000Z",
+      "checkedAt": "2026-12-28T00:10:27.000Z",
       "firstSeenAt": "2026-11-27T00:36:31Z"
     },
     {
@@ -1172,7 +1172,7 @@ window.RADAR_PUBLIC_JOBS={
       "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478595",
       "publishedAt": "2026-11-24",
       "firstSeenAt": "2026-11-25T00:29:19Z",
-      "checkedAt": "2026-12-27T00:56:39.000Z",
+      "checkedAt": "2026-12-28T00:10:27.000Z",
       "status": "按公告申请期限未到；实时受理状态待核",
       "verification": "院系在 AEA JOE 发布的岗位原文已核；校内招聘系统和既有转载岗位的对应关系待核",
       "deadline": "2027-01-10",
@@ -1550,7 +1550,7 @@ window.RADAR_PUBLIC_JOBS={
       "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478398",
       "publishedAt": "2026-10-30",
       "firstSeenAt": "2026-11-18T07:32:14.713Z",
-      "checkedAt": "2026-12-27T00:56:39.000Z",
+      "checkedAt": "2026-12-28T00:10:27.000Z",
       "status": "公告所列截止日期尚未到",
       "verification": "AEA JOE招聘公告；博士后出站、户籍和聘任条件待单位确认",
       "deadline": "2026-12-31",
@@ -1634,7 +1634,7 @@ window.RADAR_PUBLIC_JOBS={
       "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478239",
       "publishedAt": "2026-10-19",
       "firstSeenAt": "2026-11-17T16:25:00+08:00",
-      "checkedAt": "2026-12-27T00:56:39.000Z",
+      "checkedAt": "2026-12-28T00:10:27.000Z",
       "status": "JOE列12月31日，招满为止",
       "verification": "AEA JOE招聘公告；出站、户籍及具体聘任条件以单位核实为准",
       "deadline": "2026-12-31",
@@ -1963,7 +1963,7 @@ window.RADAR_PUBLIC_JOBS={
       "url": "https://www.cifcm.cn/xwdt/yjydt/202611/16/2122133806940020737.html",
       "publishedAt": "2026-11-17",
       "firstSeenAt": "2026-10-29T11:58:01+08:00",
-      "checkedAt": "2026-12-27T00:56:39.000Z",
+      "checkedAt": "2026-12-28T00:10:27.000Z",
       "status": "12月6日24:00网申已结束；笔面试等后续通知待核",
       "verification": "用人单位官网已复核，公告仅接受网申，12月6日24:00截止。证监会11月17日原页面本轮未取得，暂未核到公开笔面试节点。",
       "deadline": "2026-12-06",
@@ -2265,6 +2265,10 @@ window.RADAR_PUBLIC_JOBS={
     {
       "checkedAt": "2026-12-27T00:56:39.000Z",
       "summary": "复核AEA JOE、贸大人事及保险、基金业协会、清华与人大临期教职、社科院总公告、中央团校、国经中心、宏观院、央财、北语、南开和部分北京高校。贸大保险学院与经济学院校级网申窗口已核，官方分岗、招聘系统实时状态及部分所级公告未取得。"
+    },
+    {
+      "checkedAt": "2026-12-28T00:10:27.000Z",
+      "summary": "复核AEA JOE、清华与人大、地大及南开临期、贸大保险院网与JOE、基金业协会、社科院院级、国经中心、中央团校、宏观院、央财、北语和中石大论坛。未核实新正式岗位；两项12月27日节点已过。部分所级公告、招聘系统及分岗附件仍待核。"
     }
   ]
 };
